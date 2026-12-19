@@ -33,8 +33,18 @@ let page = 0,
   feed,
   live;
 const open = (r) => Date.parse(r.end) > Date.now();
+const conditions = {
+  HubSpot:
+    "Le programme rémunère le contenu destiné à une audience. HubSpot indique qu’il ne couvre pas l’apport direct de clients.",
+  Brevo:
+    "Brevo exige un site avec trafic et une adresse professionnelle du domaine. L’éligibilité de SELLIA reste à établir.",
+  Hostinger:
+    "Le taux dépend du volume. Vérifier le produit, la durée de souscription et les exclusions avant tout calcul.",
+};
 const rate = (f, o) =>
-  o.program && f.verified[o.program] ? e(o.rate) : "Non vérifiée";
+  o.program && f.verified[o.program]
+    ? e(o.rate) + " · " + e(conditions[o.name] || "")
+    : "Non vérifiée";
 function offer(f, m) {
   const o = f.offers[m.offer];
   return (
@@ -151,7 +161,7 @@ function render() {
       Object.values(feed.verified).filter(Boolean).length +
       " sur " +
       Object.keys(feed.verified).length +
-      ".</p><p>Le moteur compare les mots des avis à un catalogue présélectionné. Le score de similarité ne prédit pas une vente. Le prochain secteur combine fréquence des correspondances et exploration des secteurs moins ciblés.</p><p>Exécution prévue chaque jour à 05 h 27 UTC. Un retard ou une suspension est possible.</p>" +
+      ".</p><p>Le moteur compare les mots des avis à un catalogue présélectionné. Le score de similarité ne prédit pas une vente. Le prochain secteur combine fréquence des correspondances, priorité aux programmes documentés et exploration des secteurs moins ciblés.</p><p>Exécution prévue chaque jour à 05 h 27 UTC. Un retard ou une suspension est possible.</p>" +
       (feed.run
         ? link(
             "https://github.com/mohy039-collab/SELLIA/actions/runs/" + feed.run,

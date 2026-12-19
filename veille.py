@@ -55,6 +55,7 @@ def run():
  old=json.loads(Path('feed.json').read_text()) if Path('feed.json').exists() else {}
  catalog=json.loads(Path('offres.json').read_text())
  history=old.get('history',{})
+ commercial=old.get('commercial',{})
  focus=old.get('next','Numérique')
  queries={**GROUPS,'Focus':GROUPS[focus][:1]}
  checks={o['url']:o['proof'] for o in catalog}
@@ -79,18 +80,20 @@ def run():
  ids={x['id'] for x in rows}
  if len(rows)<10 and len(old.get('rows',[]))>=10:raise RuntimeError('Couverture insuffisante')
  if not rows:raise RuntimeError('Aucune preuve')
+ with_program={r['id'] for r in rows if any(verified.get(catalog[m['offer']]['program']) for m in r['matches'])}
  for k in GROUPS:
   total,hit=history.get(k,[0,0])
   sample={r['idweb'] for r in pages[k] if valid(r,now)}
+  commercial[k]=round(commercial.get(k,0)*.8)+len(sample&with_program)
   history[k]=[round(total*.8)+len(sample),round(hit*.8)+len(sample&ids)]
  # Bonus d'exploration pour les groupes moins ciblés.
  visits=old.get('visits',{})
  visits[focus]=visits.get(focus,0)+1
  def priority(k):
   total,hit=history[k]
-  return (hit+1)/(total+2)+math.sqrt(2*math.log(1+sum(visits.values()))/(1+visits.get(k,0)))
+  return (hit+1+4*commercial[k])/(total+2)+math.sqrt(2*math.log(1+sum(visits.values()))/(1+visits.get(k,0)))
  following=max(GROUPS,key=priority)
- report=dict(time=now.isoformat(),history=history,visits=visits,focus=focus,next=following,
+ report=dict(commercial=commercial,time=now.isoformat(),history=history,visits=visits,focus=focus,next=following,
   query=GROUPS[following][0],count=len(docs),rows=rows,offers=catalog,verified=verified,
   run=os.getenv('GITHUB_RUN_ID',''),focusOK=pages['Focus'] is not None)
  Path('feed.json').write_text(json.dumps(report,ensure_ascii=False,indent=1)+'\n')
