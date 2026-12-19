@@ -290,3 +290,43 @@ a {
     font-size: 13px;
   }
 }
+details {
+  background: #101827;
+  border: 1px solid #25334b;
+  border-radius: 15px;
+  margin-bottom: 12px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+summary {
+  cursor: pointer;
+  list-style: none;
+}
+summary h2 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+summary b {
+  color: #69edda;
+  font-size: 14px;
+}
+summary p:last-child {
+  margin: 8px 0 0;
+}
+details[open] summary {
+  border-bottom: 1px solid #344057;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+details h3 {
+  font-size: 16px;
+}
+#reload {
+  color: #69edda;
+}
+header a {
+  text-decoration: none;
+}
+section + section {
+  margin-top: 12px;
+}
