@@ -14,9 +14,71 @@
       "attempts": 1,
       "total": 0,
       "after": 1800124229
+    },
+    "travel:Barcelona": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800126013
     }
   },
   "events": [
+    {
+      "time": 1797706813,
+      "run": "50526904556",
+      "topic": "travel:Barcelona",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Barcelona&filter=total&fromdate=1766170813&todate=1797706813",
+      "control": {
+        "name": "Kinsta",
+        "time": 1797706813,
+        "url": "https://kinsta.com/affiliates/",
+        "markers": [
+          "$500",
+          "10%",
+          "60-day"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798311613
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "9866P21",
+          "sujet": "Barcelone en une journée",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "7.96 EUR",
+          "questions": null
+        },
+        {
+          "id": "75760P2",
+          "sujet": "Londres à pied",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.67 EUR",
+          "questions": null
+        },
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "9866P21",
+      "angle": "comparatif",
+      "frein": "prix",
+      "total": 0
+    },
     {
       "time": 1797705029,
       "run": "50523837591",
@@ -167,14 +229,6 @@
   ],
   "next": [
     {
-      "id": "9866P21",
-      "sujet": "Barcelone en une journée",
-      "programme": "Viator",
-      "reservation": true,
-      "commission": "7.96 EUR",
-      "questions": null
-    },
-    {
       "id": "75760P2",
       "sujet": "Londres à pied",
       "programme": "Viator",
@@ -188,6 +242,14 @@
       "programme": "Viator",
       "reservation": true,
       "commission": "6.8 EUR",
+      "questions": null
+    },
+    {
+      "id": "5602975P3",
+      "sujet": "Heathrow vers le centre",
+      "programme": "Viator",
+      "reservation": true,
+      "commission": "4.81 EUR",
       "questions": null
     },
     {
@@ -225,6 +287,38 @@
       ],
       "result": "Lecture indisponible",
       "next": 1798309829
+    },
+    "Kinsta": {
+      "name": "Kinsta",
+      "time": 1797706813,
+      "url": "https://kinsta.com/affiliates/",
+      "markers": [
+        "$500",
+        "10%",
+        "60-day"
+      ],
+      "result": "Mentions retrouvées",
+      "next": 1798311613
+    }
+  },
+  "acquisition": {
+    "web-0": {
+      "time": 1797706819,
+      "sector": "web",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=wordpress&q=hosting&filter=total&fromdate=1734634819&todate=1797706819",
+      "title": "wordpress",
+      "term": "hosting",
+      "total": 5,
+      "after": 1798311619
+    },
+    "vente-0": {
+      "time": 1797706819,
+      "sector": "vente",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=shopify&q=pricing&filter=total&fromdate=1734634819&todate=1797706819",
+      "title": "shopify",
+      "term": "pricing",
+      "total": 0,
+      "after": 1800126019
     }
   }
 }

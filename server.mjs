@@ -89,6 +89,11 @@ createServer((req, res) => {
     if (
       ![
         "index.html",
+        "acheteur.css",
+        "acheteur.mjs",
+        "parcours.mjs",
+        "vendeur.html",
+        "vendeur.mjs",
         "simulation.html",
         "veille.mjs",
         "strategie.mjs",
