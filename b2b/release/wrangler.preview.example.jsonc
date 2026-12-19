@@ -1,0 +1,11 @@
+// Configuration de référence seulement. AUCUN déploiement autorisé.
+// L'outil de préparation crée localement un dossier preview/ contrôlé.
+// Ne pas renommer cette configuration ni exécuter Wrangler avant validation
+// du compte, des conditions et de l'autorisation de publication.
+{
+  "name": "sellia-b2b-preview",
+  "compatibility_date": "2026-12-20",
+  "assets": {
+    "directory": "./preview"
+  }
+}
