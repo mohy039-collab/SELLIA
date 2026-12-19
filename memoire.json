@@ -19,9 +19,71 @@
       "attempts": 1,
       "total": 0,
       "after": 1800126013
+    },
+    "travel:London": {
+      "attempts": 1,
+      "total": 2,
+      "after": 1798325579
     }
   },
   "events": [
+    {
+      "time": 1797720779,
+      "run": "50550324874",
+      "topic": "travel:London",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=London&filter=total&fromdate=1766184779&todate=1797720779",
+      "control": {
+        "name": "Semrush",
+        "time": 1797720779,
+        "url": "https://www.semrush.com/lp/affiliate-program/en/",
+        "markers": [
+          "120-day",
+          "SEO Toolkit",
+          "$200"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798325579
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "75760P2",
+          "sujet": "Londres à pied",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.67 EUR",
+          "questions": null
+        },
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "75760P2",
+      "angle": "comparatif",
+      "frein": "disponibilité",
+      "total": 2
+    },
     {
       "time": 1797706813,
       "run": "50526904556",
@@ -229,14 +291,6 @@
   ],
   "next": [
     {
-      "id": "75760P2",
-      "sujet": "Londres à pied",
-      "programme": "Viator",
-      "reservation": true,
-      "commission": "4.67 EUR",
-      "questions": null
-    },
-    {
       "id": "67584P2",
       "sujet": "Versailles depuis Paris",
       "programme": "Viator",
@@ -250,6 +304,14 @@
       "programme": "Viator",
       "reservation": true,
       "commission": "4.81 EUR",
+      "questions": null
+    },
+    {
+      "id": "46018P3",
+      "sujet": "Paris en une journée",
+      "programme": "Viator",
+      "reservation": true,
+      "commission": "7.92 EUR",
       "questions": null
     },
     {
@@ -299,6 +361,18 @@
       ],
       "result": "Mentions retrouvées",
       "next": 1798311613
+    },
+    "Semrush": {
+      "name": "Semrush",
+      "time": 1797720779,
+      "url": "https://www.semrush.com/lp/affiliate-program/en/",
+      "markers": [
+        "120-day",
+        "SEO Toolkit",
+        "$200"
+      ],
+      "result": "Mentions retrouvées",
+      "next": 1798325579
     }
   },
   "acquisition": {
@@ -319,6 +393,103 @@
       "term": "pricing",
       "total": 0,
       "after": 1800126019
+    },
+    "voyage-0": {
+      "time": 1797720784,
+      "sector": "voyage",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=versailles&q=tickets&filter=total&fromdate=1734648784&todate=1797720784",
+      "title": "versailles",
+      "term": "tickets",
+      "total": 0,
+      "after": 1800139984
+    },
+    "seo-0": {
+      "time": 1797720784,
+      "sector": "seo",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=seo&q=tools&filter=total&fromdate=1734648784&todate=1797720784",
+      "title": "seo",
+      "term": "tools",
+      "total": 4,
+      "after": 1798325584
+    }
+  },
+  "veille_marches": {
+    "date": 1797720784,
+    "total_brut": 19,
+    "echantillon": 19,
+    "pistes": {
+      "26-114493": {
+        "marche": "Traduction",
+        "fin": "2026-12-21T11:00:00+00:00"
+      },
+      "26-105287": {
+        "marche": "Web",
+        "fin": "2026-12-21T14:00:00+00:00"
+      },
+      "26-111603": {
+        "marche": "Création",
+        "fin": "2026-12-21T16:00:00+00:00"
+      },
+      "26-112002": {
+        "marche": "Web",
+        "fin": "2027-01-06T12:00:00+00:00"
+      },
+      "26-114286": {
+        "marche": "Sécurité",
+        "fin": "2027-01-06T12:00:00+00:00"
+      },
+      "26-114184": {
+        "marche": "Web",
+        "fin": "2027-01-08T12:00:00+00:00"
+      },
+      "26-113450": {
+        "marche": "Web",
+        "fin": "2027-01-15T15:00:00+00:00"
+      },
+      "26-123071": {
+        "marche": "Web",
+        "fin": "2027-01-18T14:00:00+00:00"
+      },
+      "26-122321": {
+        "marche": "Traduction",
+        "fin": "2027-01-18T16:30:00+00:00"
+      },
+      "26-118229": {
+        "marche": "Sécurité",
+        "fin": "2027-01-20T15:00:00+00:00"
+      },
+      "26-119239": {
+        "marche": "Web",
+        "fin": "2027-01-21T12:00:00+00:00"
+      },
+      "26-122785": {
+        "marche": "CRM",
+        "fin": "2027-01-22T12:00:00+00:00"
+      },
+      "26-118373": {
+        "marche": "Web",
+        "fin": "2027-01-26T17:30:00+00:00"
+      }
+    },
+    "demande": {
+      "CRM": 1,
+      "Web": 7,
+      "Courriel": 0,
+      "Commerce": 0,
+      "Visibilité": 0,
+      "Création": 1,
+      "Sécurité": 2,
+      "Formation": 0,
+      "Traduction": 2
+    },
+    "priorite_recherche": "Web",
+    "recherche": {
+      "Web": 1797720784
+    },
+    "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
+    "commercial": {
+      "decision": "suspension",
+      "budget": 0
     }
   }
 }

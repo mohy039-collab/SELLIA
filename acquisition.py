@@ -38,4 +38,10 @@ def update(state, now):
 
 
 if __name__=='__main__':
-    STATE.write_text(json.dumps(update(read(STATE),int(time.time())),ensure_ascii=False,indent=2)+'\n')
+    from marches import cycle
+    from selection import choisir
+    now = int(time.time())
+    state = cycle(update(read(STATE),now),now)
+    # Aucune preuve privée ni autorisation de diffusion dans le dépôt public.
+    state["veille_marches"]["commercial"] = choisir([], now)
+    STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
