@@ -6,7 +6,7 @@ Développement non commercial. Aucun compte, secret, contact, lien affilié ou p
 
 ## Deux exécutions indépendantes
 
-- Pages sert index.html, style.css, app.mjs, engine.mjs et sources.json. Chrome récent, stockage local et Web Locks requis. Démarrer lance un cycle dans le mode affiché. Seul l’onglet ouvert peut avancer, avec suspension possible en arrière-plan. Les données persistent sur cet appareil jusqu’à effacement du stockage. Le mode Observation relit le même instantané public. Arrêter annule les deux files de cet appareil, les rapports restent consultables.
+- Pages sert index.html, style.css, app.mjs, engine.mjs et sources.json. Chrome récent, stockage local et Web Locks requis. Démarrer lance un cycle dans le mode affiché. Seul un onglet ouvert peut avancer, avec suspension possible en arrière-plan. Les données persistent sur cet appareil jusqu’à effacement du stockage. Le mode Observation relit le dernier instantané disponible. Arrêter annule les deux files de cet appareil, les rapports restent consultables.
 - Serveur privé avec Node 24 et curl. Depuis ce dossier, lancer `node server.mjs`, puis ouvrir http://127.0.0.1:8787/ sur la même machine. Le serveur lit les séries npm au démarrage de chaque cycle d’observation. Les deux modes peuvent tourner indépendamment. Le processus doit rester lancé. SQLite conserve les états et les tâches dans ~/.sellia/state.db. Pour sauvegarder, arrêter le processus puis copier ce fichier hors dépôt. Pour restaurer, replacer la copie à cet emplacement avant de relancer. Ne jamais exposer ce serveur sans authentification et HTTPS. Pages ne commande pas ce serveur.
 - GitHub Actions pourrait actualiser l’instantané public par lots sous réserve des paramètres et quotas. Aucune exécution planifiée distante configurée. Un ordinateur existant allumé peut héberger le processus, avec consommation électrique. Aucune offre permanente gratuite vérifiée.
  
@@ -23,3 +23,9 @@ Avant toute intégration Awin, Affilae, Effinity ou programme direct, vérifier 
 ## Vérification
 
 `node --test` exécute les tests moteur. Avec Playwright Python et Chromium installés, `python mobile.py https://mohy039-collab.github.io/SELLIA/` teste une session isolée et produit deux captures. Sur serveur local utiliser uniquement une base de test, le scénario modifie les files.
+
+## Actualisation et modèle
+
+Sur Pages, moteur arrêté, « Actualiser depuis npm » lit directement les quatre séries publiques sans identifiants. Comme pour toute requête web, le fournisseur voit l’adresse IP de connexion. Le dernier instantané valide est conservé dans le navigateur. Démarrer ensuite le cycle. Le modèle local ajuste une droite sur quatre totaux hebdomadaires et extrapole le cinquième. La projection de téléchargements est expérimentale et sans valeur financière. Aucun achat ni décision commerciale automatisé.
+
+Pour tester la reprise, port 8787 libre, lancer `node integration.mjs`. Le test crée une base temporaire, vérifie les refus HTTP et interrompt son propre serveur en cours de simulation avant redémarrage.

@@ -11,6 +11,9 @@ with sync_playwright() as pw:
  def tap(s):p.get_by_text(s,exact=False).first.tap()
  def size():assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
  size()
+ if 'github.io' in url:
+  tap('Actualiser depuis npm')
+  p.wait_for_selector('text=Séries vérifiées')
  tap('Démarrer')
  p.wait_for_selector('text=En veille',timeout=30000)
  p.screenshot(path='./observation.png',full_page=True)

@@ -60,30 +60,38 @@ export function command(s, action, now = Date.now()) {
   record(s, action, now);
 }
 export function trend(r) {
-  let d = r.downloads.slice(-14);
+  let d = r.downloads.slice(-28);
   if (
     !Object.hasOwn(topics, r.package) ||
-    d.length !== 14 ||
+    d.length !== 28 ||
     r.end !== d.at(-1).day ||
     d.some(
       (x, i) =>
         !Number.isSafeInteger(x.downloads) ||
         x.downloads < 0 ||
         x.day !==
-          new Date(Date.parse(r.end) - (13 - i) * 86400000)
+          new Date(Date.parse(r.end) - (27 - i) * 86400000)
             .toISOString()
             .slice(0, 10),
     )
   )
     throw Error("Série invalide");
   let total = (a) => a.reduce((n, x) => n + x.downloads, 0),
-    before = total(d.slice(0, 7)),
-    after = total(d.slice(7));
+    before = total(d.slice(-14, -7)),
+    after = total(d.slice(-7));
+  // Régression linéaire par moindres carrés sur quatre semaines complètes.
+  const weeks = [0, 7, 14, 21].map((i) => total(d.slice(i, i + 7)));
+  const slope = weeks.reduce((a, y, i) => a + (i - 1.5) * y, 0) / 5;
+  const estimate = Math.max(
+    0,
+    Math.round(weeks.reduce((a, y) => a + y, 0) / 4 + 2.5 * slope),
+  );
   if (!before) throw Error("Base de comparaison nulle");
   let score = Math.round((after / before - 1) * 1000) / 10;
   return {
     title: topics[r.package],
     score,
+    estimate,
     detail:
       r.package +
       " · " +
@@ -93,10 +101,12 @@ export function trend(r) {
       " téléchargements contre " +
       before.toLocaleString("fr-FR") +
       " la semaine précédente. Du " +
-      d[0].day +
+      d[14].day +
       " au " +
       r.end +
-      ". Usage technique, intention d’achat inconnue.",
+      ". Usage technique, intention d’achat inconnue. Projection expérimentale à 7 jours par régression sur 4 semaines : " +
+      estimate.toLocaleString("fr-FR") +
+      " téléchargements. Fiabilité non établie.",
     source: endpoint(r.package).replace("last-month", d[0].day + ":" + r.end),
   };
 }

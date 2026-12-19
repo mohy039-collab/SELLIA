@@ -1,11 +1,64 @@
-import { names, initial, command, tick } from "./engine.mjs";
+import {
+  names,
+  initial,
+  command,
+  tick,
+  topics,
+  endpoint,
+  rank,
+} from "./engine.mjs";
 const $ = (q) => document.querySelector(q),
   remote = location.origin === "http://127.0.0.1:8787";
-const data = remote
+let data = remote
   ? null
   : await fetch("sources.json")
       .then((r) => r.json())
       .catch(() => []);
+if (!remote) {
+  try {
+    const saved = JSON.parse(localStorage.getItem("sellia.npm"));
+    if (saved) {
+      rank(saved);
+      if (!data.length || saved[0].end >= data[0].end) data = saved;
+    }
+  } catch {}
+}
+$("#refresh button").onclick = async () => {
+  const b = $("#refresh button"),
+    msg = $("#refresh p");
+  b.disabled = true;
+  msg.textContent = "Lecture en cours…";
+  try {
+    const next = await Promise.all(
+      Object.keys(topics).map(async (p) => {
+        const response = await fetch(endpoint(p), {
+          credentials: "omit",
+          referrerPolicy: "no-referrer",
+          redirect: "error",
+          signal: AbortSignal.timeout(12000),
+        });
+        if (!response.ok) throw Error();
+        const r = await response.json();
+        if (r.package !== p) throw Error();
+        return r;
+      }),
+    );
+    rank(next);
+    if (data.length && next[0].end < data[0].end) throw Error();
+    localStorage.setItem("sellia.npm", JSON.stringify(next));
+    data = next;
+    msg.textContent =
+      "Séries vérifiées au " +
+      data[0].end +
+      ". Démarrez un cycle pour les analyser.";
+    render();
+  } catch {
+    msg.textContent =
+      "Actualisation impossible. Instantané précédent conservé.";
+  } finally {
+    b.disabled = false;
+  }
+};
 const mode = () => $("select").value;
 let page = 0,
   state,
@@ -78,6 +131,7 @@ function render() {
         : s.last
           ? "Dernier cycle · " + time(s.last)
           : "Aucun cycle terminé";
+  $("#refresh").hidden = remote || sim || s.status !== "Arrêté";
   $("#notice").textContent =
     (remote ? "Serveur local · " : "Cet onglet uniquement · ") +
     (sim
@@ -190,7 +244,7 @@ function render() {
         ]
           .map((x) => '<div class="line">' + x + "<span>Requise</span></div>")
           .join("") +
-        "<p>Prospection, publication de liens, paiements et collecte de coordonnées désactivés. Aucune demande envoyée.</p>",
+        `<p>Prospection, publication de liens, paiements et collecte de coordonnées désactivés. Aucune demande envoyée.</p><h3>Réseaux à étudier</h3><p>Pages officielles sans lien affilié. Accès et conditions non validés.</p><p><a rel="noreferrer" target="_blank" href="https://help.awin.com/developers/">Awin · documentation</a>　<a rel="noreferrer" target="_blank" href="https://affilae.com/fr/">Affilae</a>　<a rel="noreferrer" target="_blank" href="https://www.effinity.fr/">Effinity</a></p>`,
     ),
   ][page];
   document
