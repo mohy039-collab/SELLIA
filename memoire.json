@@ -1,0 +1,154 @@
+{
+  "memory": {
+    "travel:car rental": {
+      "attempts": 1,
+      "total": 2,
+      "after": 1798309496
+    },
+    "webmasters:Shopify": {
+      "attempts": 1,
+      "total": 1,
+      "after": 1798309558
+    }
+  },
+  "events": [
+    {
+      "time": 1797704758,
+      "run": "50523412483",
+      "topic": "webmasters:Shopify",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=Shopify&filter=total&fromdate=1766168758&todate=1797704758",
+      "ai": true,
+      "options": [
+        {
+          "id": "9866P21",
+          "sujet": "Barcelone en une journée",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "7.96 EUR",
+          "questions": null
+        },
+        {
+          "id": "75760P2",
+          "sujet": "Londres à pied",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.67 EUR",
+          "questions": null
+        },
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "Shopify",
+          "sujet": "Futurs marchands indépendants",
+          "programme": "Shopify",
+          "reservation": false,
+          "commission": "150.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "Shopify",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 1
+    },
+    {
+      "time": 1797704696,
+      "run": "",
+      "topic": "travel:car rental",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=car+rental&filter=total&fromdate=1766168696&todate=1797704696",
+      "ai": true,
+      "options": [
+        {
+          "id": "9866P21",
+          "sujet": "Barcelone en une journée",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "7.96 EUR",
+          "questions": null
+        },
+        {
+          "id": "75760P2",
+          "sujet": "Londres à pied",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.67 EUR",
+          "questions": null
+        },
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "Auto Europe",
+          "sujet": "Conducteurs louant un véhicule",
+          "programme": "Auto Europe",
+          "reservation": false,
+          "commission": "inconnue",
+          "questions": null
+        }
+      ],
+      "dossier": "Auto Europe",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 2
+    }
+  ],
+  "next": [
+    {
+      "id": "9866P21",
+      "sujet": "Barcelone en une journée",
+      "programme": "Viator",
+      "reservation": true,
+      "commission": "7.96 EUR",
+      "questions": null
+    },
+    {
+      "id": "75760P2",
+      "sujet": "Londres à pied",
+      "programme": "Viator",
+      "reservation": true,
+      "commission": "4.67 EUR",
+      "questions": null
+    },
+    {
+      "id": "67584P2",
+      "sujet": "Versailles depuis Paris",
+      "programme": "Viator",
+      "reservation": true,
+      "commission": "6.8 EUR",
+      "questions": null
+    },
+    {
+      "id": "Semrush",
+      "sujet": "Équipes SEO",
+      "programme": "Semrush",
+      "reservation": false,
+      "commission": "200.0 USD",
+      "questions": null
+    }
+  ],
+  "snapshot": {
+    "67584P2": 680,
+    "46018P3": 792,
+    "75760P2": 467,
+    "5602975P3": 481,
+    "15932P95": 432,
+    "9866P21": 796,
+    "5647016P2": 152,
+    "101036P4": 240,
+    "3731POMPSORR": 592,
+    "3731LOUVRE": 520,
+    "2452POTTER": 895,
+    "3731VATICAN": 472
+  }
+}

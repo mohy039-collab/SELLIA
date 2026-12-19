@@ -1,32 +1,26 @@
 {
- "commercial": {
-  "Numérique": 4,
-  "Équipement": 0,
-  "Services": 0
- },
- "time": "2026-12-19T17:43:50.691666+00:00",
+ "time": "2026-12-19T17:40:03.024093+00:00",
  "history": {
   "Numérique": [
-   19,
-   12
+   8,
+   5
   ],
   "Équipement": [
-   115,
-   44
+   47,
+   24
   ],
   "Services": [
-   220,
-   195
+   90,
+   80
   ]
  },
  "visits": {
-  "Numérique": 1,
-  "Services": 2
+  "Numérique": 1
  },
- "focus": "Services",
- "next": "Numérique",
- "query": "CRM",
- "count": 155,
+ "focus": "Numérique",
+ "next": "Services",
+ "query": "gardiennage",
+ "count": 144,
  "rows": [
   {
    "id": "26-122957",
@@ -35,11 +29,11 @@
    "matches": [
     {
      "offer": 2,
-     "score": 12.3
+     "score": 12.0
     },
     {
      "offer": 3,
-     "score": 11.1
+     "score": 10.8
     }
    ]
   },
@@ -50,7 +44,7 @@
    "matches": [
     {
      "offer": 0,
-     "score": 82.3
+     "score": 82.4
     },
     {
      "offer": 1,
@@ -65,11 +59,11 @@
    "matches": [
     {
      "offer": 6,
-     "score": 39.2
+     "score": 38.8
     },
     {
      "offer": 7,
-     "score": 38.8
+     "score": 38.6
     }
    ]
   },
@@ -80,11 +74,11 @@
    "matches": [
     {
      "offer": 2,
-     "score": 44.5
+     "score": 43.7
     },
     {
      "offer": 3,
-     "score": 16.7
+     "score": 16.4
     }
    ]
   },
@@ -95,11 +89,11 @@
    "matches": [
     {
      "offer": 2,
-     "score": 60.3
+     "score": 60.9
     },
     {
      "offer": 3,
-     "score": 54.4
+     "score": 55.0
     }
    ]
   },
@@ -110,7 +104,7 @@
    "matches": [
     {
      "offer": 4,
-     "score": 57.6
+     "score": 58.4
     }
    ]
   },
@@ -121,7 +115,7 @@
    "matches": [
     {
      "offer": 5,
-     "score": 53.6
+     "score": 53.3
     }
    ]
   },
@@ -132,7 +126,29 @@
    "matches": [
     {
      "offer": 6,
-     "score": 58.9
+     "score": 58.8
+    }
+   ]
+  },
+  {
+   "id": "26-121101",
+   "date": "2026-12-17",
+   "end": "2027-01-18T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 21.2
+    }
+   ]
+  },
+  {
+   "id": "26-122329",
+   "date": "2026-12-17",
+   "end": "2027-01-15T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 57.0
     }
    ]
   },
@@ -143,7 +159,29 @@
    "matches": [
     {
      "offer": 5,
-     "score": 37.8
+     "score": 37.7
+    }
+   ]
+  },
+  {
+   "id": "26-119050",
+   "date": "2026-12-09",
+   "end": "2027-01-15T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 19.7
+    }
+   ]
+  },
+  {
+   "id": "26-118578",
+   "date": "2026-12-08",
+   "end": "2027-01-11T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 42.8
     }
    ]
   },
@@ -154,7 +192,7 @@
    "matches": [
     {
      "offer": 6,
-     "score": 58.9
+     "score": 58.8
     }
    ]
   },
@@ -176,7 +214,7 @@
    "matches": [
     {
      "offer": 6,
-     "score": 45.0
+     "score": 44.9
     }
    ]
   },
@@ -187,7 +225,18 @@
    "matches": [
     {
      "offer": 5,
-     "score": 52.3
+     "score": 52.1
+    }
+   ]
+  },
+  {
+   "id": "26-116739",
+   "date": "2026-12-03",
+   "end": "2027-01-04T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 55.4
     }
    ]
   },
@@ -198,7 +247,7 @@
    "matches": [
     {
      "offer": 4,
-     "score": 45.5
+     "score": 46.1
     }
    ]
   },
@@ -209,7 +258,7 @@
    "matches": [
     {
      "offer": 6,
-     "score": 45.0
+     "score": 44.9
     }
    ]
   },
@@ -220,7 +269,40 @@
    "matches": [
     {
      "offer": 7,
-     "score": 70.4
+     "score": 70.5
+    }
+   ]
+  },
+  {
+   "id": "26-114836",
+   "date": "2026-11-27",
+   "end": "2027-01-04T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 55.4
+    }
+   ]
+  },
+  {
+   "id": "26-114181",
+   "date": "2026-11-24",
+   "end": "2026-12-29T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 31.5
+    }
+   ]
+  },
+  {
+   "id": "26-113140",
+   "date": "2026-11-22",
+   "end": "2027-01-07T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 15.3
     }
    ]
   },
@@ -231,7 +313,7 @@
    "matches": [
     {
      "offer": 5,
-     "score": 48.4
+     "score": 48.1
     }
    ]
   },
@@ -242,7 +324,7 @@
    "matches": [
     {
      "offer": 5,
-     "score": 42.8
+     "score": 41.6
     }
    ]
   },
@@ -257,7 +339,7 @@
     },
     {
      "offer": 10,
-     "score": 33.4
+     "score": 33.2
     }
    ]
   },
@@ -268,7 +350,7 @@
    "matches": [
     {
      "offer": 5,
-     "score": 20.9
+     "score": 20.7
     }
    ]
   },
@@ -279,7 +361,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 17.2
+     "score": 17.0
     }
    ]
   },
@@ -290,7 +372,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 54.8
+     "score": 54.5
     }
    ]
   },
@@ -301,7 +383,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 54.3
+     "score": 54.1
     }
    ]
   },
@@ -312,7 +394,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 37.1
+     "score": 38.1
     }
    ]
   },
@@ -323,7 +405,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 29.4
+     "score": 29.1
     }
    ]
   },
@@ -334,7 +416,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 13.8
+     "score": 13.6
     }
    ]
   },
@@ -345,7 +427,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 17.5
+     "score": 17.3
     }
    ]
   },
@@ -356,7 +438,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 25.9
+     "score": 25.5
     }
    ]
   },
@@ -367,7 +449,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 41.9
+     "score": 41.5
     }
    ]
   },
@@ -378,7 +460,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 18.3
+     "score": 21.3
     }
    ]
   },
@@ -389,7 +471,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 21.4
+     "score": 21.0
     }
    ]
   },
@@ -400,7 +482,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 15.3
+     "score": 15.2
     }
    ]
   },
@@ -411,7 +493,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 18.6
+     "score": 18.4
     }
    ]
   },
@@ -422,7 +504,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 21.0
+     "score": 24.6
     }
    ]
   },
@@ -433,7 +515,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 12.1
+     "score": 11.9
     }
    ]
   },
@@ -444,7 +526,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 23.5
+     "score": 23.0
     }
    ]
   },
@@ -455,7 +537,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 15.6
+     "score": 15.4
     }
    ]
   },
@@ -466,7 +548,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 13.7
+     "score": 13.5
     }
    ]
   },
@@ -477,7 +559,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 20.8
+     "score": 20.6
     }
    ]
   },
@@ -488,7 +570,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 18.7
+     "score": 18.4
     }
    ]
   },
@@ -499,7 +581,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 13.4
+     "score": 13.2
     }
    ]
   },
@@ -510,7 +592,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 16.9
+     "score": 19.8
     }
    ]
   },
@@ -521,7 +603,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 20.6
+     "score": 20.3
     }
    ]
   },
@@ -532,7 +614,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 14.5
+     "score": 14.3
     }
    ]
   },
@@ -543,7 +625,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 15.8
+     "score": 15.4
     }
    ]
   },
@@ -554,7 +636,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 21.1
+     "score": 20.9
     }
    ]
   },
@@ -565,7 +647,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 14.2
+     "score": 13.9
     }
    ]
   },
@@ -576,7 +658,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 20.9
+     "score": 20.6
     }
    ]
   },
@@ -587,7 +669,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 22.6
+     "score": 22.4
     }
    ]
   },
@@ -598,7 +680,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 14.6
+     "score": 14.4
     }
    ]
   },
@@ -609,7 +691,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 18.6
+     "score": 18.4
     }
    ]
   },
@@ -620,7 +702,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 23.7
+     "score": 27.7
     }
    ]
   },
@@ -631,7 +713,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 15.9
+     "score": 15.6
     }
    ]
   },
@@ -642,7 +724,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 43.5
+     "score": 42.1
     }
    ]
   },
@@ -653,7 +735,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 8.2
+     "score": 10.4
     }
    ]
   },
@@ -664,7 +746,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 6.2
+     "score": 7.9
     }
    ]
   },
@@ -675,7 +757,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 15.2
+     "score": 17.9
     }
    ]
   },
@@ -686,7 +768,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 13.8
+     "score": 13.6
     }
    ]
   },
@@ -697,7 +779,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 26.4
+     "score": 25.9
     }
    ]
   },
@@ -708,7 +790,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 14.5
+     "score": 14.3
     }
    ]
   },
@@ -719,7 +801,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 31.7
+     "score": 36.4
     }
    ]
   },
@@ -730,7 +812,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 20.0
+     "score": 19.7
     }
    ]
   },
@@ -741,7 +823,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 45.2
+     "score": 44.5
     }
    ]
   },
@@ -752,7 +834,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 10.2
+     "score": 12.9
     }
    ]
   },
@@ -763,7 +845,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 27.8
+     "score": 27.0
     }
    ]
   },
@@ -774,7 +856,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 21.3
+     "score": 21.0
     }
    ]
   },
@@ -785,7 +867,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 10.0
+     "score": 12.5
     }
    ]
   },
@@ -796,7 +878,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 36.4
+     "score": 36.0
     }
    ]
   },
@@ -807,7 +889,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 27.3
+     "score": 27.1
     }
    ]
   },
@@ -818,7 +900,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 6.0
+     "score": 7.5
     }
    ]
   },
@@ -829,7 +911,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 9.0
+     "score": 11.5
     }
    ]
   },
@@ -840,7 +922,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 22.4
+     "score": 26.1
     }
    ]
   },
@@ -851,7 +933,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 14.6
+     "score": 14.4
     }
    ]
   },
@@ -862,7 +944,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 15.4
+     "score": 15.2
     }
    ]
   },
@@ -873,7 +955,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 14.1
+     "score": 13.9
     }
    ]
   },
@@ -884,7 +966,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 19.1
+     "score": 18.7
     }
    ]
   },
@@ -895,7 +977,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 8.0
+     "score": 10.2
     }
    ]
   },
@@ -906,7 +988,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 60.6
+     "score": 60.1
     }
    ]
   },
@@ -917,7 +999,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 19.9
+     "score": 19.5
     }
    ]
   },
@@ -928,7 +1010,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 17.1
+     "score": 16.8
     }
    ]
   },
@@ -939,7 +1021,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 39.2
+     "score": 39.1
     }
    ]
   },
@@ -950,7 +1032,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 19.7
+     "score": 19.2
     }
    ]
   },
@@ -961,7 +1043,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 12.2
+     "score": 11.8
     }
    ]
   },
@@ -972,7 +1054,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 23.7
+     "score": 23.3
     }
    ]
   },
@@ -983,7 +1065,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 22.0
+     "score": 21.5
     }
    ]
   },
@@ -994,7 +1076,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 23.3
+     "score": 22.9
     }
    ]
   },
@@ -1005,7 +1087,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 5.6
+     "score": 7.2
     }
    ]
   },
@@ -1016,7 +1098,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 18.6
+     "score": 18.4
     }
    ]
   },
@@ -1027,7 +1109,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 28.8
+     "score": 27.7
     }
    ]
   },
@@ -1038,7 +1120,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 33.2
+     "score": 32.8
     }
    ]
   },
@@ -1049,7 +1131,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 19.0
+     "score": 18.7
     }
    ]
   },
@@ -1060,7 +1142,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 13.8
+     "score": 13.6
     }
    ]
   },
@@ -1071,7 +1153,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 23.1
+     "score": 22.9
     }
    ]
   },
@@ -1082,7 +1164,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 22.9
+     "score": 22.7
     }
    ]
   },
@@ -1093,7 +1175,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 25.6
+     "score": 29.7
     }
    ]
   },
@@ -1104,7 +1186,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 19.0
+     "score": 18.5
     }
    ]
   },
@@ -1115,7 +1197,7 @@
    "matches": [
     {
      "offer": 11,
-     "score": 18.5
+     "score": 18.2
     }
    ]
   },
@@ -1126,7 +1208,7 @@
    "matches": [
     {
      "offer": 9,
-     "score": 9.4
+     "score": 11.6
     }
    ]
   },
@@ -1137,7 +1219,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 21.8
+     "score": 21.5
     }
    ]
   },
@@ -1148,128 +1230,7 @@
    "matches": [
     {
      "offer": 10,
-     "score": 20.5
-    }
-   ]
-  },
-  {
-   "id": "26-115813",
-   "date": "2026-12-01",
-   "end": "2026-12-21T15:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 10.7
-    }
-   ]
-  },
-  {
-   "id": "26-114793",
-   "date": "2026-11-27",
-   "end": "2027-01-04T15:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 26.3
-    }
-   ]
-  },
-  {
-   "id": "26-113570",
-   "date": "2026-11-25",
-   "end": "2026-12-30T11:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 7.8
-    }
-   ]
-  },
-  {
-   "id": "26-113855",
-   "date": "2026-11-24",
-   "end": "2026-12-28T17:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 30.2
-    }
-   ]
-  },
-  {
-   "id": "26-113993",
-   "date": "2026-11-24",
-   "end": "2027-01-06T12:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 24.9
-    }
-   ]
-  },
-  {
-   "id": "26-113223",
-   "date": "2026-11-24",
-   "end": "2026-12-28T11:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 6.5
-    }
-   ]
-  },
-  {
-   "id": "26-113841",
-   "date": "2026-11-24",
-   "end": "2026-12-21T14:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 10.8
-    }
-   ]
-  },
-  {
-   "id": "26-113274",
-   "date": "2026-11-24",
-   "end": "2026-12-21T13:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 8.6
-    }
-   ]
-  },
-  {
-   "id": "26-113036",
-   "date": "2026-11-22",
-   "end": "2026-12-23T15:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 7.7
-    }
-   ]
-  },
-  {
-   "id": "26-9113",
-   "date": "2026-01-28",
-   "end": "2027-02-27T11:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 25.2
-    }
-   ]
-  },
-  {
-   "id": "24-31969",
-   "date": "2024-03-19",
-   "end": "2028-05-19T09:00:00+00:00",
-   "matches": [
-    {
-     "offer": 9,
-     "score": 11.3
+     "score": 20.2
     }
    ]
   }
@@ -1488,7 +1449,7 @@
   "https://www.moustachebikes.com/fr/": true,
   "https://www.procity.eu/fr/": true,
   "https://www.manutan-collectivites.fr/": true,
-  "https://www.canon.fr/business/products/office-printers/": false,
+  "https://www.canon.fr/business/products/office-printers/": true,
   "https://www.securitas.fr/": true,
   "https://www.onet.fr/": true,
   "https://www.suez.fr/": true,
@@ -1496,6 +1457,6 @@
   "https://www.brevo.com/partners/affiliates/": true,
   "https://www.hostinger.com/affiliates": true
  },
- "run": "50518990235",
+ "run": "",
  "focusOK": true
 }

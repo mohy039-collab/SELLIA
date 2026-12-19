@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Python",
+    "source": "https://www.datacamp.com/courses/intro-to-python-for-data-science",
+    "reviews": 11614
+  },
+  {
+    "title": "SQL",
+    "source": "https://www.datacamp.com/courses/introduction-to-sql",
+    "reviews": 70181
+  },
+  {
+    "title": "Power BI",
+    "source": "https://www.datacamp.com/courses/introduction-to-power-bi",
+    "reviews": 24931
+  },
+  {
+    "title": "Tableau",
+    "source": "https://www.datacamp.com/courses/introduction-to-tableau",
+    "reviews": 6251
+  }
+]
