@@ -1,26 +1,31 @@
 {
- "time": "2026-12-19T17:41:00.537503+00:00",
+ "commercial": {
+  "Numérique": 4,
+  "Équipement": 0,
+  "Services": 0
+ },
+ "time": "2026-12-19T17:43:50.691666+00:00",
  "history": {
   "Numérique": [
-   14,
-   9
+   19,
+   12
   ],
   "Équipement": [
-   85,
-   35
+   115,
+   44
   ],
   "Services": [
-   162,
-   144
+   220,
+   195
   ]
  },
  "visits": {
   "Numérique": 1,
-  "Services": 1
+  "Services": 2
  },
  "focus": "Services",
- "next": "Services",
- "query": "gardiennage",
+ "next": "Numérique",
+ "query": "CRM",
  "count": 155,
  "rows": [
   {
@@ -1491,6 +1496,6 @@
   "https://www.brevo.com/partners/affiliates/": true,
   "https://www.hostinger.com/affiliates": true
  },
- "run": "50518698681",
+ "run": "50518990235",
  "focusOK": true
 }

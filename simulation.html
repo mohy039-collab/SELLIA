@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#090e18" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' ; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>SELLIA · Tableau de bord</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong
+          ><svg viewBox="0 0 36 36">
+            <path
+              d="M33 5H13L4 14l6 6h13l-6 6H5M3 31h19l10-10-6-6H13l5-5h12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          >SELLIA</strong
+        ><select aria-label="Mode">
+          <option>Simulation</option>
+          <option disabled>Production · verrouillée</option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <a href="./">← Veille commerciale</a><br />
+      <small id="scope"></small>
+      <h1>Tableau de bord</h1>
+      <section class="hero">
+        <canvas width="760" height="330" aria-hidden="true"></canvas>
+        <div class="front">
+          <small>ÉTAT DU MOTEUR</small>
+          <h2 id="status"></h2>
+          <p id="info"></p>
+          <div id="controls">
+            <button>▶　Démarrer</button><button>Ⅱ　Pause</button
+            ><button>■　Arrêter</button>
+          </div>
+        </div>
+      </section>
+      <p id="notice"></p>
+      <div id="refresh" hidden>
+        <button>Actualiser</button>
+        <p aria-live="polite">
+          Lecture facultative de quatre séries publiques avant démarrage.
+        </p>
+      </div>
+      <nav>
+        <button>Vue d’ensemble</button><button>Résultats</button
+        ><button>Finances</button><button>Journal</button
+        ><button>Autorisations</button>
+      </nav>
+      <div id="content"></div>
+      <footer>
+        Production verrouillée · Budget autorisé 0 € · Aucun contact externe
+      </footer>
+    </main>
+    <dialog>
+      <button id="close">Fermer</button>
+      <div id="detail"></div>
+    </dialog>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

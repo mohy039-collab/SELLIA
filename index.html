@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#090e18" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; connect-src 'self' https://api.npmjs.org; object-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'"
     />
-    <title>SELLIA · Tableau de bord</title>
+    <title>SELLIA · Veille commerciale</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -23,49 +23,35 @@
               stroke-width="3"
             /></svg
           >SELLIA</strong
-        ><select aria-label="Mode">
-          <option>Observation</option>
-          <option>Simulation</option>
-          <option disabled>Production · verrouillée</option>
-        </select>
+        ><a href="simulation.html">Simulation →</a>
       </div>
     </header>
     <main>
-      <small id="scope"></small>
-      <h1>Tableau de bord</h1>
+      <small>OBSERVATION · PRODUCTION VERROUILLÉE</small>
+      <h1>Veille commerciale</h1>
       <section class="hero">
         <canvas width="760" height="330" aria-hidden="true"></canvas>
         <div class="front">
-          <small>ÉTAT DU MOTEUR</small>
-          <h2 id="status"></h2>
+          <small>DEMANDES PUBLIQUES · FRANCE</small>
+          <h2 id="status">Lecture du bulletin…</h2>
           <p id="info"></p>
-          <div id="controls">
-            <button>▶　Démarrer</button><button>Ⅱ　Pause</button
-            ><button>■　Arrêter</button>
-          </div>
+          <button id="reload">Relire le bulletin</button>
         </div>
       </section>
       <p id="notice"></p>
-      <div id="refresh" hidden>
-        <button>Actualiser depuis npm</button>
-        <p aria-live="polite">
-          Lecture facultative de quatre séries publiques avant démarrage.
-        </p>
-      </div>
       <nav>
-        <button>Vue d’ensemble</button><button>Résultats</button
-        ><button>Finances</button><button>Journal</button
-        ><button>Autorisations</button>
+        <button class="active">Dossiers</button><button>Détections</button
+        ><button>Commissions</button><button>Journal</button>
       </nav>
       <div id="content"></div>
       <footer>
-        Production verrouillée · Budget autorisé 0 € · Aucun contact externe
+        0 € encaissé · 0 € dépensé · Aucune prospection<br />
+        <a
+          href="https://github.com/mohy039-collab/SELLIA/actions/workflows/veille.yml"
+          >Gérer ou suspendre la veille sur GitHub</a
+        >
       </footer>
     </main>
-    <dialog>
-      <button id="close">Fermer</button>
-      <div id="detail"></div>
-    </dialog>
-    <script type="module" src="app.mjs"></script>
+    <script type="module" src="veille.mjs"></script>
   </body>
 </html>
