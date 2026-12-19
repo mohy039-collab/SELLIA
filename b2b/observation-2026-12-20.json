@@ -1,0 +1,231 @@
+{
+  "observe_utc": "2026-12-19T23:06:37.092053+00:00",
+  "mode": "veille_publique",
+  "sources": {
+    "boamp": {
+      "lecture": "api_ouverte",
+      "usage": "veille_marche_uniquement",
+      "conditions": "https://www.data.gouv.fr/dataservices/api-bulletin-officiel-des-annonces-des-marches-publics-boamp"
+    },
+    "go4worldbusiness": {
+      "lecture": "bloquee_automatisation",
+      "usage": "aucune_importation",
+      "conditions": "https://www.go4worldbusiness.com/terms"
+    },
+    "alibaba_rfq": {
+      "lecture": "en_attente_autorisation",
+      "usage": "aucune_importation",
+      "conditions": "https://seller.alibaba.com/rfq"
+    },
+    "sellia_inbound": {
+      "lecture": "a_mettre_en_service",
+      "usage": "demande_volontaire",
+      "conditions": null
+    }
+  },
+  "prospects_affilies": 0,
+  "contacts": 0,
+  "commissions_encaissees": 0,
+  "niches": {
+    "emballages_expedition": {
+      "statut": "observe",
+      "source_api": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records?select=idweb%2Cobjet%2Cdatelimitereponse%2Cdateparution&limit=30&where=datelimitereponse%3Enow%28%29+and+%28objet+like+%22cartons+d%27emballage%22+or+objet+like+%22emballages%22+or+objet+like+%22cartons%22%29&order_by=datelimitereponse+asc",
+      "total_brut": 6,
+      "avis_examined": 6,
+      "classes": {
+        "hors_perimetre": 6,
+        "a_revoir": 0,
+        "demande_publique_documentee": 0,
+        "invalides": 0
+      },
+      "echantillon_tronque": false,
+      "references": [],
+      "prospects_affilies": 0
+    },
+    "presentoirs": {
+      "statut": "observe",
+      "source_api": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records?select=idweb%2Cobjet%2Cdatelimitereponse%2Cdateparution&limit=30&where=datelimitereponse%3Enow%28%29+and+%28objet+like+%22pr%C3%A9sentoirs%22+or+objet+like+%22rayonnages%22%29&order_by=datelimitereponse+asc",
+      "total_brut": 2,
+      "avis_examined": 2,
+      "classes": {
+        "hors_perimetre": 0,
+        "a_revoir": 2,
+        "demande_publique_documentee": 0,
+        "invalides": 0
+      },
+      "echantillon_tronque": false,
+      "references": [
+        {
+          "reference": "26-115936",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-115936",
+          "parution": "2026-12-02",
+          "date_limite": "2027-01-05T15:00:00+00:00",
+          "classe": "a_revoir",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-118989",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-118989",
+          "parution": "2026-12-09",
+          "date_limite": "2027-01-11T16:00:00+00:00",
+          "classe": "a_revoir",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        }
+      ],
+      "prospects_affilies": 0
+    },
+    "papeterie": {
+      "statut": "observe",
+      "source_api": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records?select=idweb%2Cobjet%2Cdatelimitereponse%2Cdateparution&limit=30&where=datelimitereponse%3Enow%28%29+and+%28objet+like+%22papeterie%22+or+objet+like+%22fournitures+de+bureau%22%29&order_by=datelimitereponse+asc",
+      "total_brut": 15,
+      "avis_examined": 15,
+      "classes": {
+        "hors_perimetre": 0,
+        "a_revoir": 2,
+        "demande_publique_documentee": 13,
+        "invalides": 0
+      },
+      "echantillon_tronque": false,
+      "references": [
+        {
+          "reference": "26-112410",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-112410",
+          "parution": "2026-11-20",
+          "date_limite": "2026-12-23T13:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-114019",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-114019",
+          "parution": "2026-11-26",
+          "date_limite": "2026-12-28T11:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-118667",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-118667",
+          "parution": "2026-12-10",
+          "date_limite": "2026-12-28T11:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-116796",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-116796",
+          "parution": "2026-12-04",
+          "date_limite": "2027-01-06T10:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-116278",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-116278",
+          "parution": "2026-12-02",
+          "date_limite": "2027-01-08T15:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-116057",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-116057",
+          "parution": "2026-12-02",
+          "date_limite": "2027-01-11T15:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-114114",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-114114",
+          "parution": "2026-11-26",
+          "date_limite": "2027-01-11T15:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-120320",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-120320",
+          "parution": "2026-12-13",
+          "date_limite": "2027-01-12T16:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-112658",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-112658",
+          "parution": "2026-11-21",
+          "date_limite": "2027-01-14T11:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-119667",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-119667",
+          "parution": "2026-12-10",
+          "date_limite": "2027-01-14T12:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-117966",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-117966",
+          "parution": "2026-12-07",
+          "date_limite": "2027-01-15T12:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-118180",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-118180",
+          "parution": "2026-12-07",
+          "date_limite": "2027-01-15T17:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-121830",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-121830",
+          "parution": "2026-12-16",
+          "date_limite": "2027-01-18T12:00:00+00:00",
+          "classe": "a_revoir",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-119642",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-119642",
+          "parution": "2026-12-12",
+          "date_limite": "2027-01-21T11:00:00+00:00",
+          "classe": "a_revoir",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        },
+        {
+          "reference": "26-119674",
+          "source": "https://www.boamp.fr/pages/avis/?q=idweb:26-119674",
+          "parution": "2026-12-12",
+          "date_limite": "2027-01-28T11:00:00+00:00",
+          "classe": "demande_publique_documentee",
+          "contact_autorise": false,
+          "affiliation_eligible": false
+        }
+      ],
+      "prospects_affilies": 0
+    }
+  }
+}
