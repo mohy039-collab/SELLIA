@@ -1,3 +1,15 @@
+# SELLIA · Phase 4
+
+[Conseiller public de simulation](https://mohy039-collab.github.io/SELLIA/)
+
+Les exemples et vendeurs du parcours acheteur sont fictifs. L’analyse se fait dans le navigateur par classification bayésienne et extraction de contraintes en français. Quatre familles couvertes. Le moteur demande les paramètres manquants, trie les offres compatibles par coût et refuse celles qui dépassent le budget. Les prix, options et commissions de ce banc d’essai sont entièrement simulés. Le passage au vendeur est une navigation locale, sans transaction. La référence et les étapes de la simulation restent dans sessionStorage sur Pages. Aucun message, profil ou événement de visite n'est envoyé à SELLIA par cette page. Les journaux techniques de l'hébergeur sont indépendants.
+
+Le tableau de bord authentifié, ses données, ses brouillons et ses accès sont hébergés séparément du dépôt public. L’ancienne interface d’observation ne sert pas d’espace privé. Le workflow interroge uniquement des totaux publics pour prioriser les recherches. acquisition.py ajoute deux contrôles thématiques par cycle sur des fenêtres de 730 jours sans conserver de texte utilisateur. Un volume de questions ne prouve ni achat ni trafic pour SELLIA.
+
+Tests supplémentaires avec node parcours.test.mjs et python3 mobile.py https://mohy039-collab.github.io/SELLIA/. Le banc comparatif ia/banc.mjs prend le chemin du modèle GGUF et un fichier de résultats en arguments, après installation des dépendances du dossier ia. Douze cas synthétiques à sortie contrainte. Les modèles génératifs ne reçoivent pas les messages des visiteurs.
+
+---
+
 # SELLIA · Phase 3
 
 [Application](https://mohy039-collab.github.io/SELLIA/) · [Journal et arrêt du workflow](https://github.com/mohy039-collab/SELLIA/actions/workflows/veille.yml)

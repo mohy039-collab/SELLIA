@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['controle.py', 'rentabilite.py', 'ia/**', 'programmes.json', 'preuves.json', '.github/workflows/veille.yml']
+    paths: ['acquisition.py', 'controle.py', 'rentabilite.py', 'ia/**', 'programmes.json', 'preuves.json', '.github/workflows/veille.yml']
 permissions:
   contents: write
 concurrency: sellia-observation
@@ -32,7 +32,9 @@ jobs:
           npm ci --prefix ia --no-audit --no-fund --ignore-scripts --omit=optional
           curl -fsSL --retry 1 --max-time 215 --max-filesize 491400032 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o modele.gguf
       - name: Sélectionner la recherche et lire les volumes publics
-        run: python3 rentabilite.py
+        run: |
+          python3 rentabilite.py
+          python3 acquisition.py
       - name: Sauvegarder la mémoire sur la branche bulletin
         env:
           GH_TOKEN: ${{ github.token }}
