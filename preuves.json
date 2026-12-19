@@ -12,7 +12,8 @@
     "signal": "Au moins 5 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 44
   },
   {
     "title": "Paris en une journée",
@@ -27,7 +28,8 @@
     "signal": "Au moins 5 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 67
   },
   {
     "title": "Londres à pied",
@@ -42,7 +44,8 @@
     "signal": "Au moins 5 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 51
   },
   {
     "title": "Heathrow vers le centre",
@@ -57,7 +60,8 @@
     "signal": "Au moins 5 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 55
   },
   {
     "title": "Sagrada Família avec guide",
@@ -72,7 +76,8 @@
     "signal": "Au moins 5 réservations sur 12 h",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 56
   },
   {
     "title": "Barcelone en une journée",
@@ -87,7 +92,8 @@
     "signal": "Au moins 10 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 62
   },
   {
     "title": "Barcelone en tuk-tuk électrique",
@@ -102,7 +108,8 @@
     "signal": "Au moins 5 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 33
   },
   {
     "title": "Arrivée à l’aéroport de Barcelone",
@@ -117,7 +124,8 @@
     "signal": "Au moins 2 réservations le jour du relevé",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 50
   },
   {
     "title": "Pompéi et côte amalfitaine depuis Rome",
@@ -132,7 +140,8 @@
     "signal": "Au moins 5 réservations sur 12 h",
     "recent": true,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 50
   },
   {
     "title": "Visite guidée du Louvre",
@@ -147,7 +156,8 @@
     "signal": "Historique uniquement · avis visibles en novembre 2026",
     "recent": false,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 52
   },
   {
     "title": "Studios Warner près de Londres",
@@ -162,7 +172,8 @@
     "signal": "Historique uniquement · avis visibles en décembre 2026",
     "recent": false,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 47
   },
   {
     "title": "Musées du Vatican et chapelle Sixtine",
@@ -177,6 +188,7 @@
     "signal": "Historique uniquement · avis visibles en décembre 2026",
     "recent": false,
     "program": "Viator",
-    "date": "2026-12-19"
+    "date": "2026-12-19",
+    "lead": 62
   }
 ]

@@ -9,9 +9,71 @@
       "attempts": 1,
       "total": 1,
       "after": 1798309558
+    },
+    "webmasters:Semrush": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800124229
     }
   },
   "events": [
+    {
+      "time": 1797705029,
+      "run": "50523837591",
+      "topic": "webmasters:Semrush",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=Semrush&filter=total&fromdate=1766169029&todate=1797705029",
+      "control": {
+        "name": "Shopify",
+        "time": 1797705029,
+        "url": "https://help.shopify.com/en/affiliates/earnings",
+        "markers": [
+          "France (FR)",
+          "150 USD",
+          "full price"
+        ],
+        "result": "Lecture indisponible",
+        "next": 1798309829
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "9866P21",
+          "sujet": "Barcelone en une journée",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "7.96 EUR",
+          "questions": null
+        },
+        {
+          "id": "75760P2",
+          "sujet": "Londres à pied",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.67 EUR",
+          "questions": null
+        },
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "Semrush",
+          "sujet": "Équipes SEO",
+          "programme": "Semrush",
+          "reservation": false,
+          "commission": "200.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "Semrush",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 0
+    },
     {
       "time": 1797704758,
       "run": "50523412483",
@@ -129,11 +191,11 @@
       "questions": null
     },
     {
-      "id": "Semrush",
-      "sujet": "Équipes SEO",
-      "programme": "Semrush",
+      "id": "Kinsta",
+      "sujet": "Agences WordPress",
+      "programme": "Kinsta",
       "reservation": false,
-      "commission": "200.0 USD",
+      "commission": "50.0 USD",
       "questions": null
     }
   ],
@@ -150,5 +212,19 @@
     "3731LOUVRE": 520,
     "2452POTTER": 895,
     "3731VATICAN": 472
+  },
+  "checks": {
+    "Shopify": {
+      "name": "Shopify",
+      "time": 1797705029,
+      "url": "https://help.shopify.com/en/affiliates/earnings",
+      "markers": [
+        "France (FR)",
+        "150 USD",
+        "full price"
+      ],
+      "result": "Lecture indisponible",
+      "next": 1798309829
+    }
   }
 }
