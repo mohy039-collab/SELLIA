@@ -1,0 +1,552 @@
+[
+  {
+    "name": "Viator",
+    "sector": "Voyage",
+    "client": "Voyageurs réservant une activité",
+    "rate": "8 % sur réservation réalisée",
+    "entry": "Inscription gratuite, aucun minimum de trafic ou d’abonnés",
+    "tracking": "Lien individuel, cookie 30 j, activité effectuée",
+    "channel": "Articles, blogs, vidéos et réseaux",
+    "payment": "PayPal hebdomadaire sans seuil ou banque mensuelle dès 50 USD",
+    "region": "?",
+    "status": "?",
+    "block": "Dossier",
+    "sources": [
+      "https://partnerresources.viator.com/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Auto Europe",
+    "sector": "Automobile",
+    "client": "Conducteurs louant un véhicule",
+    "rate": "Montant non publié",
+    "entry": "Candidature éditeur",
+    "tracking": "Liens ou codes, location terminée",
+    "channel": "Site, liens profonds et moteur en marque blanche",
+    "payment": "Dépôt électronique",
+    "region": "?",
+    "status": "?",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.autoeurope.com/affiliate-program/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Omio",
+    "sector": "Transport",
+    "client": "Voyageurs comparant train et autocar",
+    "rate": "Par redirection, tarif selon marché et volume",
+    "entry": "Site évalué sous 14 jours ouvrés",
+    "tracking": "Identifiant unique de redirection",
+    "channel": "Site et outils du programme",
+    "payment": "Virement à partir de 100 €, 30 à 60 j après validation de facture",
+    "region": "Selon marché, vérifier disponibilité",
+    "status": "Facture nécessaire, statut à préciser",
+    "block": "Cotation et facture",
+    "sources": [
+      "https://www.omio.com/affiliate"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Booking.com",
+    "sector": "Hébergement",
+    "client": "Voyageurs cherchant un logement",
+    "rate": "Non précisé",
+    "entry": "Via réseau partenaire officiel",
+    "tracking": "Réservation qualifiée via outil de suivi",
+    "channel": "Intégration sur site",
+    "payment": "?",
+    "region": "Dépend du réseau",
+    "status": "?",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.booking.com/affiliate-program/v2/index.html"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "World Nomads",
+    "sector": "Assurance voyage",
+    "client": "Voyageurs recherchant une couverture",
+    "rate": "Rémunération au devis non chiffrée",
+    "entry": "Examen du site et conformité assurance",
+    "tracking": "Lien partenaire vers devis",
+    "channel": "Site et guide voyage sous restrictions",
+    "payment": "Toutes les deux semaines par dépôt ou Payoneer",
+    "region": "Produits selon pays de résidence",
+    "status": "Agrément et règles locales à contrôler",
+    "block": "Assurance réglementée",
+    "sources": [
+      "https://www.worldnomads.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "LUGGit",
+    "sector": "Services particuliers",
+    "client": "Clients d’hébergements avec bagages",
+    "rate": "Commission non chiffrée",
+    "entry": "Partenaire hébergeur",
+    "tracking": "Réservation par le client de l’hébergement",
+    "channel": "Parcours client de location courte durée",
+    "payment": "?",
+    "region": "Destinations desservies seulement",
+    "status": "Hôte ou gestionnaire attendu",
+    "block": "Pas d’hébergement exploité",
+    "sources": [
+      "https://www.luggit.app/partners"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Skillshare",
+    "sector": "Formation",
+    "client": "Apprenants créatifs",
+    "rate": "20 % par nouveau client, plafond 34 USD",
+    "entry": "Audience pertinente et compte gratuit",
+    "tracking": "Lien, 30 j pour souscrire",
+    "channel": "Blog, Pinterest, réseaux",
+    "payment": "Impact, 30 j après fin du mois de verrouillage",
+    "region": "?",
+    "status": "?",
+    "block": "Audience requise",
+    "sources": [
+      "https://www.skillshare.com/en/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "DataCamp",
+    "sector": "Formation",
+    "client": "Particuliers en reconversion data",
+    "rate": "Contrat 7,5–25 % première année ou 15–80 % premier mois. Vitrine 15–20 % ou 50–80 %",
+    "entry": "Site détenu et approuvé",
+    "tracking": "Lien, jusqu’à 30 j, offre individuelle sans remboursement",
+    "channel": "Contenu sur site détenu, accord à contrôler",
+    "payment": "Fin du mois suivant conversion",
+    "region": "?",
+    "status": "?",
+    "block": "Taux individuel inconnu",
+    "sources": [
+      "https://www.datacamp.com/affiliates",
+      "https://www.datacamp.com/affiliates/terms-and-conditions"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Udemy",
+    "sector": "Formation",
+    "client": "Acheteurs de cours à la carte",
+    "rate": "Non chiffré sur la présentation",
+    "entry": "Candidature examinée",
+    "tracking": "Achat valide via lien",
+    "channel": "Contenu et créations du programme",
+    "payment": "?",
+    "region": "?",
+    "status": "?",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.udemy.com/affiliate/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Shopify",
+    "sector": "Commerce",
+    "client": "Futurs marchands indépendants",
+    "rate": "150 USD pour un marchand France, 25 ou 150 USD selon zone",
+    "entry": "Site actif, audience établie, contenu original",
+    "tracking": "Lien 30 j, suivi d’essai jusqu’à 400 j, premier mois plein tarif Basic, Grow ou Advanced",
+    "channel": "Guides et formations e-commerce",
+    "payment": "Impact, minimum 10 USD, banque ou PayPal",
+    "region": "France dans le groupe à 150 USD, lieu du marchand",
+    "status": "Fiscalité selon résidence, statut à confirmer",
+    "block": "Audience à établir",
+    "sources": [
+      "https://www.shopify.com/affiliates",
+      "https://help.shopify.com/en/affiliates/earnings"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Semrush",
+    "sector": "Services entreprises",
+    "client": "Équipes SEO",
+    "rate": "SEO Toolkit 200 USD, Semrush One 300 USD, essais éligibles 10 USD au palier initial",
+    "entry": "Site pertinent avec 1 000 visiteurs uniques par mois ou audience sociale comparable",
+    "tracking": "Dernier clic 120 j, nouveau compte et cookies acceptés",
+    "channel": "Tutoriels et tests sur média approuvé",
+    "payment": "Impact, verrouillage 27 j après fin de mois puis paiement 21 j après le mois de verrouillage",
+    "region": "?",
+    "status": "?",
+    "block": "Seuil de trafic",
+    "sources": [
+      "https://www.semrush.com/lp/affiliate-program/en/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "HubSpot",
+    "sector": "Services entreprises",
+    "client": "Petites entreprises équipant leurs ventes",
+    "rate": "30 % récurrents jusqu’à 12 mois",
+    "entry": "Contenu pertinent soumis à sélection",
+    "tracking": "Lien Impact, pas d’apport direct de clients",
+    "channel": "Articles et comparatifs",
+    "payment": "Virement ou PayPal dès 10 USD",
+    "region": "Restrictions export",
+    "status": "?",
+    "block": "Audience éditoriale nécessaire",
+    "sources": [
+      "https://www.hubspot.com/partners/affiliates",
+      "https://legal.hubspot.com/affiliate-program-agreement"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Hostinger",
+    "sector": "Hébergement web",
+    "client": "Créateurs de sites",
+    "rate": "Vitrine dès 40 %, contrat selon offre, plafond 300 USD par vente",
+    "entry": "Déclaration des sites et sources de trafic",
+    "tracking": "Cookie jusqu’à 30 j, hébergement éligible 12 mois ou plus, contrôle 45 j",
+    "channel": "Sites déclarés et contenus transparents",
+    "payment": "3 conversions approuvées minimum, PayPal 100 USD ou virement 500 USD",
+    "region": "Sanctions US, UE et ONU",
+    "status": "Individu ou entité dans le contrat, fiscalité locale distincte",
+    "block": "Barème particulier à confirmer",
+    "sources": [
+      "https://www.hostinger.com/affiliates",
+      "https://www.hostinger.com/legal/affiliate-program-agreement"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Brevo",
+    "sector": "Services entreprises",
+    "client": "PME marketing",
+    "rate": "Forfait non chiffré",
+    "entry": "Site avec trafic et courriel professionnel du domaine",
+    "tracking": "Cookie 90 j, nouveau client abonné",
+    "channel": "Contenus éditeur et blog",
+    "payment": "?",
+    "region": "?",
+    "status": "Courriel professionnel, statut inconnu",
+    "block": "Trafic et domaine",
+    "sources": [
+      "https://www.brevo.com/partners/affiliates/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Kinsta",
+    "sector": "Hébergement web",
+    "client": "Agences WordPress",
+    "rate": "50 à 500 USD puis 10 % mensuels sur hébergement WordPress géré",
+    "entry": "Site examiné",
+    "tracking": "Dernier contact, cookie 60 j",
+    "channel": "Guides et bannières sur site",
+    "payment": "PayPal du 15 au 20, solde approuvé supérieur à 50 USD",
+    "region": "Pays desservis à vérifier",
+    "status": "?",
+    "block": "Offre précise et audience à prouver",
+    "sources": [
+      "https://kinsta.com/affiliates/",
+      "https://kinsta.com/affiliates/faq/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "GetResponse",
+    "sector": "Services entreprises",
+    "client": "Entrepreneurs lançant une newsletter",
+    "rate": "40 % sur 12 mois, jusqu’à 60 % selon palier",
+    "entry": "Inscription PartnerStack",
+    "tracking": "Lien suivi, conversion sous 90 j",
+    "channel": "Contenu éducatif avec lien approuvé",
+    "payment": "PartnerStack vers le 13 du mois",
+    "region": "?",
+    "status": "?",
+    "block": "Demande à documenter",
+    "sources": [
+      "https://www.getresponse.com/affiliate-programs"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Bluehost",
+    "sector": "Hébergement web",
+    "client": "Créateurs WordPress",
+    "rate": "Dès 65 USD par vente qualifiée",
+    "entry": "Approbation éditeur",
+    "tracking": "Cookie 30 j, vente validée",
+    "channel": "Site, guides WordPress",
+    "payment": "45 à 70 j, PayPal ou virement",
+    "region": "?",
+    "status": "?",
+    "block": "Demande à documenter",
+    "sources": [
+      "https://www.bluehost.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "DreamHost",
+    "sector": "Hébergement web",
+    "client": "Propriétaires de sites",
+    "rate": "Jusqu’à 1 000 USD, barème par formule à déterminer",
+    "entry": "Candidature ouverte",
+    "tracking": "Lien dédié, maintien 97 j",
+    "channel": "Tutoriels et site",
+    "payment": "Virement mensuel sans minimum après validation",
+    "region": "?",
+    "status": "?",
+    "block": "Plafond seul",
+    "sources": [
+      "https://www.dreamhost.com/affiliates/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "NordVPN",
+    "sector": "Services numériques",
+    "client": "Particuliers cherchant un VPN",
+    "rate": "100 % offre 1 mois, 40 % sur 1 ou 2 ans, renouvellement 30 %",
+    "entry": "Programme partenaire",
+    "tracking": "Cookie 30 j",
+    "channel": "Contenu et ressources partenaire",
+    "payment": "?",
+    "region": "Légalité locale du service à vérifier",
+    "status": "?",
+    "block": "Paiement et territoire",
+    "sources": [
+      "https://nordvpn.com/affiliate/"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Surfshark",
+    "sector": "Services numériques",
+    "client": "Particuliers cherchant un VPN",
+    "rate": "Dès 40 % nouvelles ventes",
+    "entry": "Réseau partenaire",
+    "tracking": "Dernier clic 30 j, remboursement possible",
+    "channel": "Média affilié approuvé",
+    "payment": "Sur demande dès 100 USD, après validation",
+    "region": "Restrictions locales à contrôler",
+    "status": "?",
+    "block": "Territoire et offre",
+    "sources": [
+      "https://surfshark.com/affiliate"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "ExpressVPN",
+    "sector": "Services numériques",
+    "client": "Utilisateurs de connexions distantes",
+    "rate": "Variable selon volume",
+    "entry": "Candidature partenaire",
+    "tracking": "Vente suivie, fenêtre inconnue",
+    "channel": "Média partenaire à valider",
+    "payment": "?",
+    "region": "Légalité locale à contrôler",
+    "status": "?",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.expressvpn.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Adobe",
+    "sector": "Création",
+    "client": "Créateurs et photographes",
+    "rate": "85 % premier mois ou 8,33 % annuel prépayé selon produit",
+    "entry": "Campagne approuvée Partnerize",
+    "tracking": "Lien balisé 30 j, vente valide hors essai et annulation",
+    "channel": "Site et bannières approuvées",
+    "payment": "Partnerize, échéance inconnue",
+    "region": "Produits et pays sélectionnés",
+    "status": "?",
+    "block": "Pays et licence à vérifier",
+    "sources": [
+      "https://www.adobe.com/affiliates.html"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Grammarly",
+    "sector": "Services numériques",
+    "client": "Rédacteurs anglophones",
+    "rate": "Montant non affiché",
+    "entry": "Inscription éditeur",
+    "tracking": "Suivi multiappareil et cookie 90 j",
+    "channel": "Contenu et créations du programme",
+    "payment": "?",
+    "region": "?",
+    "status": "?",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.grammarly.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Notion",
+    "sector": "Services entreprises",
+    "client": "Équipes collaboratives",
+    "rate": "Jusqu’à 50 USD par activation et 20 % de la première année",
+    "entry": "Nouvelles candidatures suspendues sur la page",
+    "tracking": "Dernier clic 180 j, Plus ou Business, reprise possible sous 2 mois",
+    "channel": "Lien éditorial",
+    "payment": "?",
+    "region": "?",
+    "status": "?",
+    "block": "Programme fermé",
+    "sources": [
+      "https://www.notion.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Wix",
+    "sector": "Services numériques",
+    "client": "Indépendants créant un site",
+    "rate": "Variable selon région",
+    "entry": "Approbation préalable",
+    "tracking": "Lien dédié",
+    "channel": "Site détenu et réseaux",
+    "payment": "Périodique, seuil inconnu",
+    "region": "Taux selon région",
+    "status": "?",
+    "block": "Tarif à obtenir",
+    "sources": [
+      "https://www.wix.com/about/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Squarespace",
+    "sector": "Services numériques",
+    "client": "Créateurs de boutiques",
+    "rate": "Montant après candidature",
+    "entry": "Sélection par Impact",
+    "tracking": "Abonnement qualifié via lien",
+    "channel": "Site et bannières",
+    "payment": "USD via Impact",
+    "region": "Pays pris en charge par Impact",
+    "status": "?",
+    "block": "Tarif après admission",
+    "sources": [
+      "https://www.squarespace.com/affiliate"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Etsy",
+    "sector": "Produits physiques",
+    "client": "Acheteurs de créations artisanales",
+    "rate": "Pourcentage non vérifié",
+    "entry": "Majorité légale, canaux approuvés",
+    "tracking": "Dernier clic admissible, 7 j web et application selon partenaire",
+    "channel": "Site éditorial, filière Creator si réseaux majoritaires",
+    "payment": "Validation typique après 30 j, versement à préciser",
+    "region": "Pays et réseau à confirmer",
+    "status": "Majorité et informations fiscales",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.etsy.com/affiliates",
+      "https://www.etsy.com/legal/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "eBay Partner Network",
+    "sector": "Produits physiques",
+    "client": "Acheteurs de produits neufs ou occasion",
+    "rate": "Selon catégorie et plafond, exclusions",
+    "entry": "Adhésion EPN",
+    "tracking": "Achat immédiat 24 h ou enchère sous 24 h gagnée sous 10 j",
+    "channel": "Lien partenaire, canal à confirmer",
+    "payment": "?",
+    "region": "Selon marché",
+    "status": "?",
+    "block": "Catégorie et taux à confirmer",
+    "sources": [
+      "https://partnernetwork.ebay.com/our-program/rate-card"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Chewy",
+    "sector": "Produits physiques",
+    "client": "Propriétaires d’animaux",
+    "rate": "Non chiffré",
+    "entry": "Impact, approbation",
+    "tracking": "Lien et commande qualifiée",
+    "channel": "Blog ou site",
+    "payment": "Impact mensuel, compte ou chèque",
+    "region": "Page États-Unis, autres zones inconnues",
+    "status": "Obligations fiscales de l’affilié",
+    "block": "Marché non établi",
+    "sources": [
+      "https://www.chewy.com/app/content/affiliate"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Printful",
+    "sector": "Produits physiques",
+    "client": "Boutiques d’impression à la demande",
+    "rate": "10 % du coût de production hors taxes après remise, 12 mois B2B ou ponctuel B2C",
+    "entry": "Inscription partenaire",
+    "tracking": "Lien avec cookie 30 j",
+    "channel": "Articles et vidéos",
+    "payment": "PayPal dès 25 USD",
+    "region": "?",
+    "status": "?",
+    "block": "Demande à documenter",
+    "sources": [
+      "https://www.printful.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Newegg",
+    "sector": "Électronique",
+    "client": "Acheteurs de composants PC",
+    "rate": "Non chiffré",
+    "entry": "Site obligatoire et examiné",
+    "tracking": "Liens profonds vers les produits",
+    "channel": "Site approuvé",
+    "payment": "?",
+    "region": "Programme Newegg.com à vérifier",
+    "status": "?",
+    "block": "Barème absent",
+    "sources": [
+      "https://www.newegg.com/affiliates"
+    ],
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Razer",
+    "sector": "Électronique",
+    "client": "Joueurs équipant leur PC",
+    "rate": "Jusqu’à 15 % selon produit",
+    "entry": "Inscription Impact",
+    "tracking": "Fenêtre de 14 j",
+    "channel": "Site et créations autorisées",
+    "payment": "Verrouillage après 1 mois et 15 j puis paiement 23 j après fin du mois de verrouillage",
+    "region": "Plus de 40 marchés, liste à vérifier",
+    "status": "Type d’organisation demandé",
+    "block": "Taux effectif à vérifier",
+    "sources": [
+      "https://www.razer.com/affiliate"
+    ],
+    "checked": "2026-12-19"
+  }
+]

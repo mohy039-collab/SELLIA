@@ -1,36 +1,46 @@
-name: Veille publique SELLIA
+name: SELLIA · Analyse économique
 on:
   schedule:
-    - cron: '27 5 * * *'
+    - cron: '27 5,17 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['veille.py', 'offres.json', '.github/workflows/veille.yml']
+    paths: ['rentabilite.py', 'ia/**', 'programmes.json', 'preuves.json', '.github/workflows/veille.yml']
 permissions:
   contents: write
 concurrency: sellia-observation
 jobs:
-  observation:
-    if: github.repository == 'mohy039-collab/SELLIA' && !github.event.repository.private && github.ref == 'refs/heads/main'
+  analyse:
+    if: github.repository == 'mohy039-collab/SELLIA' && github.event.repository.private == false && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Lire les avis et mettre à jour le bulletin public
+        with:
+          persist-credentials: false
+      - name: Reprendre la mémoire publique
         run: |
           set -eu
-          if git ls-remote --exit-code origin refs/heads/bulletin; then
-            git fetch --depth=1 origin refs/heads/bulletin:refs/remotes/origin/bulletin
-            git show FETCH_HEAD:feed.json > feed.json
+          git fetch --depth=1 origin refs/heads/bulletin:refs/remotes/origin/bulletin
+          if git cat-file -e origin/bulletin:memoire.json 2>/dev/null; then
+            git show origin/bulletin:memoire.json > memoire.json
           fi
-          python3 veille.py
+      - name: Préparer le modèle Qwen sur CPU
+        continue-on-error: true
+        run: |
+          set -eu
+          npm ci --prefix ia --no-audit --no-fund --ignore-scripts --omit=optional
+          curl -fsSL --retry 1 --max-time 215 --max-filesize 491400032 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o modele.gguf
+      - name: Sélectionner la recherche et lire les volumes publics
+        run: python3 rentabilite.py
+      - name: Sauvegarder la mémoire sur la branche bulletin
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
           git config user.name sellia-observation
           git config user.email sellia@users.noreply.github.com
-          git add feed.json
+          git add memoire.json
           tree=$(git write-tree)
-          if git show-ref --verify --quiet refs/remotes/origin/bulletin; then
-            new=$(git commit-tree "$tree" -p refs/remotes/origin/bulletin -m 'Observation BOAMP')
-          else
-            new=$(git commit-tree "$tree" -p HEAD -m 'Observation initiale')
-          fi
-          git push origin "$new:refs/heads/bulletin"
+          new=$(git commit-tree "$tree" -p refs/remotes/origin/bulletin -m 'Décision économique')
+          git -c credential.helper='!gh auth git-credential' push origin "$new:refs/heads/bulletin"
