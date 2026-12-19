@@ -1,6 +1,7 @@
 """Recherche économique en lecture seule. Pas de contact ni de transaction."""
 import datetime as dt
 import hashlib
+import controle
 import json
 import os
 import subprocess
@@ -104,10 +105,13 @@ def observe(url):
 def run():
     now = int(dt.datetime.now(dt.timezone.utc).timestamp())
     state = read(STATE) if STATE.exists() else dict(memory={},events=[])
-    items = candidates()
+    checks = state.setdefault('checks',{})
+    control = controle.check(read('programmes.json'),checks,now)
+    items = {k:v for k,v in candidates().items()
+             if checks.get(v['name'],{}).get('result') != 'Barème à relire'}
     options = plan(items,state['memory'],now)
     if not options:
-        state['events'] = [dict(time=now,run=os.getenv('GITHUB_RUN_ID',''),idle=True)]+state['events'][:119]
+        state['events'] = [dict(time=now,run=os.getenv('GITHUB_RUN_ID',''),control=control,idle=True)]+state['events'][:119]
         state['next'] = []
         STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
         return
@@ -118,7 +122,7 @@ def run():
     params = dict(site=item['site'],title=item['term'],filter='total',fromdate=now-365*DAY,todate=now)
     url = 'https://api.stackexchange.com/2.3/search/advanced?'+urlencode(params)
     event = dict(time=now,run=os.getenv('GITHUB_RUN_ID',''),topic=topic,url=url,
-                 ai=ai,options=options,**decision)
+                 control=control,ai=ai,options=options,**decision)
     record = dict(prev,attempts=prev.get('attempts',0)+1)
     try:
         total = observe(url)

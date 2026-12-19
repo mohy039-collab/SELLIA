@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['rentabilite.py', 'ia/**', 'programmes.json', 'preuves.json', '.github/workflows/veille.yml']
+    paths: ['controle.py', 'rentabilite.py', 'ia/**', 'programmes.json', 'preuves.json', '.github/workflows/veille.yml']
 permissions:
   contents: write
 concurrency: sellia-observation

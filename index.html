@@ -8,7 +8,7 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'"
     />
-    <title>SELLIA · Veille commerciale</title>
+    <title>SELLIA · Potentiel commercial</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -28,20 +28,20 @@
     </header>
     <main>
       <small>OBSERVATION · PRODUCTION VERROUILLÉE</small>
-      <h1>Veille commerciale</h1>
+      <h1>Potentiel commercial</h1>
       <section class="hero">
         <canvas width="760" height="330" aria-hidden="true"></canvas>
         <div class="front">
-          <small>DEMANDES PUBLIQUES · FRANCE</small>
-          <h2 id="status">Lecture du bulletin…</h2>
+          <small>COMMISSIONS · AVANT ADMISSION</small>
+          <h2 id="status">Lecture des preuves…</h2>
           <p id="info"></p>
-          <button id="reload">Relire le bulletin</button>
+          <button id="reload">Actualiser</button>
         </div>
       </section>
       <p id="notice"></p>
       <nav>
-        <button class="active">Dossiers</button><button>Détections</button
-        ><button>Commissions</button><button>Journal</button>
+        <button class="active">Offres</button><button>Partenaires</button
+        ><button>Pistes</button><button>Décisions IA</button>
       </nav>
       <div id="content"></div>
       <footer>
@@ -52,6 +52,6 @@
         >
       </footer>
     </main>
-    <script type="module" src="veille.mjs"></script>
+    <script type="module" src="strategie.mjs"></script>
   </body>
 </html>
