@@ -1,0 +1,1462 @@
+{
+ "time": "2026-12-19T17:40:03.024093+00:00",
+ "history": {
+  "Numérique": [
+   8,
+   5
+  ],
+  "Équipement": [
+   47,
+   24
+  ],
+  "Services": [
+   90,
+   80
+  ]
+ },
+ "visits": {
+  "Numérique": 1
+ },
+ "focus": "Numérique",
+ "next": "Services",
+ "query": "gardiennage",
+ "count": 144,
+ "rows": [
+  {
+   "id": "26-122957",
+   "date": "2026-12-18",
+   "end": "2027-01-15T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 2,
+     "score": 12.0
+    },
+    {
+     "offer": 3,
+     "score": 10.8
+    }
+   ]
+  },
+  {
+   "id": "26-122785",
+   "date": "2026-12-18",
+   "end": "2027-01-22T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 0,
+     "score": 82.4
+    },
+    {
+     "offer": 1,
+     "score": 70.9
+    }
+   ]
+  },
+  {
+   "id": "26-121353",
+   "date": "2026-12-17",
+   "end": "2027-01-19T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 6,
+     "score": 38.8
+    },
+    {
+     "offer": 7,
+     "score": 38.6
+    }
+   ]
+  },
+  {
+   "id": "26-114184",
+   "date": "2026-11-24",
+   "end": "2027-01-08T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 2,
+     "score": 43.7
+    },
+    {
+     "offer": 3,
+     "score": 16.4
+    }
+   ]
+  },
+  {
+   "id": "26-112785",
+   "date": "2026-11-22",
+   "end": "2027-01-07T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 2,
+     "score": 60.9
+    },
+    {
+     "offer": 3,
+     "score": 55.0
+    }
+   ]
+  },
+  {
+   "id": "26-122315",
+   "date": "2026-12-19",
+   "end": "2027-01-29T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 4,
+     "score": 58.4
+    }
+   ]
+  },
+  {
+   "id": "26-121976",
+   "date": "2026-12-18",
+   "end": "2027-01-22T14:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 53.3
+    }
+   ]
+  },
+  {
+   "id": "26-122009",
+   "date": "2026-12-18",
+   "end": "2027-01-15T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 6,
+     "score": 58.8
+    }
+   ]
+  },
+  {
+   "id": "26-121101",
+   "date": "2026-12-17",
+   "end": "2027-01-18T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 21.2
+    }
+   ]
+  },
+  {
+   "id": "26-122329",
+   "date": "2026-12-17",
+   "end": "2027-01-15T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 57.0
+    }
+   ]
+  },
+  {
+   "id": "26-121529",
+   "date": "2026-12-17",
+   "end": "2027-01-20T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 37.7
+    }
+   ]
+  },
+  {
+   "id": "26-119050",
+   "date": "2026-12-09",
+   "end": "2027-01-15T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 19.7
+    }
+   ]
+  },
+  {
+   "id": "26-118578",
+   "date": "2026-12-08",
+   "end": "2027-01-11T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 42.8
+    }
+   ]
+  },
+  {
+   "id": "26-117878",
+   "date": "2026-12-06",
+   "end": "2027-01-08T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 6,
+     "score": 58.8
+    }
+   ]
+  },
+  {
+   "id": "26-117242",
+   "date": "2026-12-05",
+   "end": "2026-12-21T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 100.0
+    }
+   ]
+  },
+  {
+   "id": "26-117263",
+   "date": "2026-12-05",
+   "end": "2027-01-21T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 6,
+     "score": 44.9
+    }
+   ]
+  },
+  {
+   "id": "26-116919",
+   "date": "2026-12-04",
+   "end": "2027-01-04T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 52.1
+    }
+   ]
+  },
+  {
+   "id": "26-116739",
+   "date": "2026-12-03",
+   "end": "2027-01-04T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 55.4
+    }
+   ]
+  },
+  {
+   "id": "26-117426",
+   "date": "2026-12-03",
+   "end": "2027-01-08T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 4,
+     "score": 46.1
+    }
+   ]
+  },
+  {
+   "id": "26-115785",
+   "date": "2026-12-01",
+   "end": "2027-01-06T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 6,
+     "score": 44.9
+    }
+   ]
+  },
+  {
+   "id": "26-115035",
+   "date": "2026-11-28",
+   "end": "2027-01-22T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 7,
+     "score": 70.5
+    }
+   ]
+  },
+  {
+   "id": "26-114836",
+   "date": "2026-11-27",
+   "end": "2027-01-04T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 55.4
+    }
+   ]
+  },
+  {
+   "id": "26-114181",
+   "date": "2026-11-24",
+   "end": "2026-12-29T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 31.5
+    }
+   ]
+  },
+  {
+   "id": "26-113140",
+   "date": "2026-11-22",
+   "end": "2027-01-07T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 8,
+     "score": 15.3
+    }
+   ]
+  },
+  {
+   "id": "26-112941",
+   "date": "2026-11-22",
+   "end": "2027-01-07T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 48.1
+    }
+   ]
+  },
+  {
+   "id": "26-112117",
+   "date": "2026-11-20",
+   "end": "2027-01-04T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 41.6
+    }
+   ]
+  },
+  {
+   "id": "26-111619",
+   "date": "2026-11-18",
+   "end": "2026-12-21T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 46.6
+    },
+    {
+     "offer": 10,
+     "score": 33.2
+    }
+   ]
+  },
+  {
+   "id": "25-19139",
+   "date": "2025-02-20",
+   "end": "2035-02-19T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 5,
+     "score": 20.7
+    }
+   ]
+  },
+  {
+   "id": "26-122309",
+   "date": "2026-12-19",
+   "end": "2027-01-18T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 17.0
+    }
+   ]
+  },
+  {
+   "id": "26-122410",
+   "date": "2026-12-19",
+   "end": "2027-01-20T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 54.5
+    }
+   ]
+  },
+  {
+   "id": "26-122478",
+   "date": "2026-12-19",
+   "end": "2027-02-02T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 54.1
+    }
+   ]
+  },
+  {
+   "id": "26-122227",
+   "date": "2026-12-19",
+   "end": "2027-01-27T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 38.1
+    }
+   ]
+  },
+  {
+   "id": "26-123065",
+   "date": "2026-12-18",
+   "end": "2027-01-06T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 29.1
+    }
+   ]
+  },
+  {
+   "id": "26-122000",
+   "date": "2026-12-18",
+   "end": "2027-02-05T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 13.6
+    }
+   ]
+  },
+  {
+   "id": "26-122829",
+   "date": "2026-12-18",
+   "end": "2027-01-12T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 17.3
+    }
+   ]
+  },
+  {
+   "id": "26-121927",
+   "date": "2026-12-18",
+   "end": "2027-01-28T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 25.5
+    }
+   ]
+  },
+  {
+   "id": "26-121631",
+   "date": "2026-12-18",
+   "end": "2027-01-25T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 41.5
+    }
+   ]
+  },
+  {
+   "id": "26-122701",
+   "date": "2026-12-18",
+   "end": "2027-01-18T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 21.3
+    }
+   ]
+  },
+  {
+   "id": "26-121912",
+   "date": "2026-12-18",
+   "end": "2027-01-28T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 21.0
+    }
+   ]
+  },
+  {
+   "id": "26-121873",
+   "date": "2026-12-18",
+   "end": "2027-01-28T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 15.2
+    }
+   ]
+  },
+  {
+   "id": "26-122190",
+   "date": "2026-12-18",
+   "end": "2027-01-27T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 18.4
+    }
+   ]
+  },
+  {
+   "id": "26-120463",
+   "date": "2026-12-17",
+   "end": "2027-01-19T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 24.6
+    }
+   ]
+  },
+  {
+   "id": "26-121250",
+   "date": "2026-12-17",
+   "end": "2027-01-22T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 11.9
+    }
+   ]
+  },
+  {
+   "id": "26-122414",
+   "date": "2026-12-17",
+   "end": "2027-01-22T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 23.0
+    }
+   ]
+  },
+  {
+   "id": "26-121515",
+   "date": "2026-12-17",
+   "end": "2027-01-18T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 15.4
+    }
+   ]
+  },
+  {
+   "id": "26-120760",
+   "date": "2026-12-17",
+   "end": "2027-01-20T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 13.5
+    }
+   ]
+  },
+  {
+   "id": "26-121217",
+   "date": "2026-12-17",
+   "end": "2027-01-20T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 20.6
+    }
+   ]
+  },
+  {
+   "id": "26-121499",
+   "date": "2026-12-17",
+   "end": "2027-02-03T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 18.4
+    }
+   ]
+  },
+  {
+   "id": "26-120582",
+   "date": "2026-12-17",
+   "end": "2027-01-18T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 13.2
+    }
+   ]
+  },
+  {
+   "id": "26-121034",
+   "date": "2026-12-17",
+   "end": "2027-02-04T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 19.8
+    }
+   ]
+  },
+  {
+   "id": "26-121056",
+   "date": "2026-12-17",
+   "end": "2027-01-19T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 20.3
+    }
+   ]
+  },
+  {
+   "id": "26-121494",
+   "date": "2026-12-17",
+   "end": "2027-02-01T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 14.3
+    }
+   ]
+  },
+  {
+   "id": "26-120534",
+   "date": "2026-12-17",
+   "end": "2027-01-19T17:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 15.4
+    }
+   ]
+  },
+  {
+   "id": "26-121133",
+   "date": "2026-12-17",
+   "end": "2027-01-21T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 20.9
+    }
+   ]
+  },
+  {
+   "id": "26-121552",
+   "date": "2026-12-17",
+   "end": "2026-12-28T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 13.9
+    }
+   ]
+  },
+  {
+   "id": "26-121526",
+   "date": "2026-12-17",
+   "end": "2027-01-22T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 20.6
+    }
+   ]
+  },
+  {
+   "id": "26-121448",
+   "date": "2026-12-16",
+   "end": "2027-01-06T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 22.4
+    }
+   ]
+  },
+  {
+   "id": "26-120887",
+   "date": "2026-12-15",
+   "end": "2027-01-15T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 14.4
+    }
+   ]
+  },
+  {
+   "id": "26-120865",
+   "date": "2026-12-15",
+   "end": "2027-01-18T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 18.4
+    }
+   ]
+  },
+  {
+   "id": "26-121009",
+   "date": "2026-12-15",
+   "end": "2026-12-28T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 27.7
+    }
+   ]
+  },
+  {
+   "id": "26-120378",
+   "date": "2026-12-15",
+   "end": "2027-01-22T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 15.6
+    }
+   ]
+  },
+  {
+   "id": "26-120380",
+   "date": "2026-12-15",
+   "end": "2027-01-18T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 42.1
+    }
+   ]
+  },
+  {
+   "id": "26-120352",
+   "date": "2026-12-14",
+   "end": "2027-01-18T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 10.4
+    }
+   ]
+  },
+  {
+   "id": "26-120774",
+   "date": "2026-12-14",
+   "end": "2027-01-08T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 7.9
+    }
+   ]
+  },
+  {
+   "id": "26-120214",
+   "date": "2026-12-13",
+   "end": "2027-01-12T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 17.9
+    }
+   ]
+  },
+  {
+   "id": "26-119901",
+   "date": "2026-12-13",
+   "end": "2027-01-27T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 13.6
+    }
+   ]
+  },
+  {
+   "id": "26-120247",
+   "date": "2026-12-13",
+   "end": "2027-01-13T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 25.9
+    }
+   ]
+  },
+  {
+   "id": "26-119984",
+   "date": "2026-12-13",
+   "end": "2027-01-15T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 14.3
+    }
+   ]
+  },
+  {
+   "id": "26-119804",
+   "date": "2026-12-13",
+   "end": "2027-01-22T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 36.4
+    }
+   ]
+  },
+  {
+   "id": "26-119968",
+   "date": "2026-12-13",
+   "end": "2027-02-04T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 19.7
+    }
+   ]
+  },
+  {
+   "id": "26-119720",
+   "date": "2026-12-12",
+   "end": "2027-01-22T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 44.5
+    }
+   ]
+  },
+  {
+   "id": "26-120064",
+   "date": "2026-12-11",
+   "end": "2027-01-15T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 12.9
+    }
+   ]
+  },
+  {
+   "id": "26-119860",
+   "date": "2026-12-11",
+   "end": "2027-01-22T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 27.0
+    }
+   ]
+  },
+  {
+   "id": "26-119254",
+   "date": "2026-12-11",
+   "end": "2027-01-14T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 21.0
+    }
+   ]
+  },
+  {
+   "id": "26-118705",
+   "date": "2026-12-10",
+   "end": "2027-01-21T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 12.5
+    }
+   ]
+  },
+  {
+   "id": "26-118994",
+   "date": "2026-12-10",
+   "end": "2027-01-08T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 36.0
+    }
+   ]
+  },
+  {
+   "id": "26-118764",
+   "date": "2026-12-10",
+   "end": "2027-01-11T09:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 27.1
+    }
+   ]
+  },
+  {
+   "id": "26-119606",
+   "date": "2026-12-10",
+   "end": "2027-01-12T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 7.5
+    }
+   ]
+  },
+  {
+   "id": "26-118729",
+   "date": "2026-12-10",
+   "end": "2027-01-11T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 11.5
+    }
+   ]
+  },
+  {
+   "id": "26-118292",
+   "date": "2026-12-09",
+   "end": "2027-01-29T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 26.1
+    }
+   ]
+  },
+  {
+   "id": "26-119035",
+   "date": "2026-12-09",
+   "end": "2027-01-15T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 14.4
+    }
+   ]
+  },
+  {
+   "id": "26-118295",
+   "date": "2026-12-09",
+   "end": "2027-01-13T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 15.2
+    }
+   ]
+  },
+  {
+   "id": "26-118341",
+   "date": "2026-12-09",
+   "end": "2027-01-27T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 13.9
+    }
+   ]
+  },
+  {
+   "id": "26-118477",
+   "date": "2026-12-09",
+   "end": "2027-01-08T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 18.7
+    }
+   ]
+  },
+  {
+   "id": "26-118231",
+   "date": "2026-12-09",
+   "end": "2027-01-18T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 10.2
+    }
+   ]
+  },
+  {
+   "id": "26-118095",
+   "date": "2026-12-08",
+   "end": "2027-01-07T09:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 60.1
+    }
+   ]
+  },
+  {
+   "id": "26-118427",
+   "date": "2026-12-08",
+   "end": "2027-01-07T17:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 19.5
+    }
+   ]
+  },
+  {
+   "id": "26-117995",
+   "date": "2026-12-08",
+   "end": "2027-01-15T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 16.8
+    }
+   ]
+  },
+  {
+   "id": "26-118758",
+   "date": "2026-12-08",
+   "end": "2027-01-18T12:30:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 39.1
+    }
+   ]
+  },
+  {
+   "id": "26-118083",
+   "date": "2026-12-07",
+   "end": "2027-01-06T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 19.2
+    }
+   ]
+  },
+  {
+   "id": "26-118363",
+   "date": "2026-12-07",
+   "end": "2026-12-23T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 11.8
+    }
+   ]
+  },
+  {
+   "id": "26-118370",
+   "date": "2026-12-07",
+   "end": "2026-12-22T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 23.3
+    }
+   ]
+  },
+  {
+   "id": "26-117523",
+   "date": "2026-12-06",
+   "end": "2026-12-28T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 21.5
+    }
+   ]
+  },
+  {
+   "id": "26-117679",
+   "date": "2026-12-06",
+   "end": "2027-01-13T10:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 22.9
+    }
+   ]
+  },
+  {
+   "id": "26-117378",
+   "date": "2026-12-05",
+   "end": "2027-01-07T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 7.2
+    }
+   ]
+  },
+  {
+   "id": "26-117363",
+   "date": "2026-12-05",
+   "end": "2027-01-04T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 18.4
+    }
+   ]
+  },
+  {
+   "id": "26-117386",
+   "date": "2026-12-05",
+   "end": "2027-01-11T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 27.7
+    }
+   ]
+  },
+  {
+   "id": "26-117455",
+   "date": "2026-12-05",
+   "end": "2027-01-04T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 32.8
+    }
+   ]
+  },
+  {
+   "id": "26-117254",
+   "date": "2026-12-05",
+   "end": "2027-01-15T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 18.7
+    }
+   ]
+  },
+  {
+   "id": "26-116984",
+   "date": "2026-12-04",
+   "end": "2027-01-20T16:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 13.6
+    }
+   ]
+  },
+  {
+   "id": "26-116850",
+   "date": "2026-12-04",
+   "end": "2027-01-11T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 22.9
+    }
+   ]
+  },
+  {
+   "id": "26-117188",
+   "date": "2026-12-04",
+   "end": "2027-01-05T15:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 22.7
+    }
+   ]
+  },
+  {
+   "id": "26-116394",
+   "date": "2026-12-03",
+   "end": "2027-01-04T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 29.7
+    }
+   ]
+  },
+  {
+   "id": "26-117218",
+   "date": "2026-12-03",
+   "end": "2027-01-07T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 18.5
+    }
+   ]
+  },
+  {
+   "id": "26-116608",
+   "date": "2026-12-03",
+   "end": "2027-01-15T11:00:00+00:00",
+   "matches": [
+    {
+     "offer": 11,
+     "score": 18.2
+    }
+   ]
+  },
+  {
+   "id": "26-116626",
+   "date": "2026-12-03",
+   "end": "2027-01-12T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 9,
+     "score": 11.6
+    }
+   ]
+  },
+  {
+   "id": "26-116058",
+   "date": "2026-12-02",
+   "end": "2026-12-23T12:00:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 21.5
+    }
+   ]
+  },
+  {
+   "id": "26-115881",
+   "date": "2026-12-02",
+   "end": "2027-01-20T11:30:00+00:00",
+   "matches": [
+    {
+     "offer": 10,
+     "score": 20.2
+    }
+   ]
+  }
+ ],
+ "offers": [
+  {
+   "name": "HubSpot",
+   "product": "Logiciel CRM",
+   "proof": [
+    "logiciel crm"
+   ],
+   "pattern": "\\bcrm\\b",
+   "keywords": "CRM marketing déploiement solution",
+   "gap": "La version gratuite ne garantit aucune commission.",
+   "action": "Comparer les fonctions B2C payantes et les exigences RGPD.",
+   "method": "Comparatif des CRM pour équipes marketing",
+   "url": "https://www.hubspot.fr/products/crm",
+   "program": "https://www.hubspot.com/partners/affiliates",
+   "terms": [
+    "30% recurring",
+    "up to 1 year"
+   ],
+   "rate": "30 % récurrents, jusqu’à 1 an sur ventes admissibles"
+  },
+  {
+   "name": "Brevo",
+   "product": "CRM et automatisation marketing",
+   "proof": [
+    "CRM",
+    "marketing"
+   ],
+   "pattern": "\\bcrm\\b",
+   "keywords": "CRM marketing solution",
+   "gap": "Montant public non établi.",
+   "action": "Vérifier la migration et les volumes de contacts.",
+   "method": "Guide de migration CRM",
+   "url": "https://www.brevo.com/fr/",
+   "program": "https://www.brevo.com/partners/affiliates/",
+   "terms": [
+    "fixed commission",
+    "90 days"
+   ],
+   "rate": "Forfait non chiffré par nouveau client admissible, cookie 90 jours"
+  },
+  {
+   "name": "Hostinger",
+   "product": "Hébergement web",
+   "proof": [
+    "hébergement web"
+   ],
+   "pattern": "hebergement.*(internet|web)|web.*hebergement",
+   "keywords": "hébergement web sites internet infogérance",
+   "gap": "Infogérance, localisation et SLA à confirmer.",
+   "action": "Lire le lot hébergement et vérifier les niveaux de service.",
+   "method": "Guide des critères de choix d’un hébergeur",
+   "url": "https://www.hostinger.com/fr/hebergement-web",
+   "program": "https://www.hostinger.com/affiliates",
+   "terms": [
+    "starts at 40",
+    "eligible sale"
+   ],
+   "rate": "À partir de 40 % par vente admissible"
+  },
+  {
+   "name": "OVHcloud",
+   "product": "Hébergement web et cloud",
+   "proof": [
+    "hébergement web"
+   ],
+   "pattern": "hebergement.*(internet|web)|web.*hebergement",
+   "keywords": "hébergement web sites internet cloud",
+   "gap": "Services complémentaires non vérifiés.",
+   "action": "Vérifier la réversibilité et les sauvegardes.",
+   "method": "Grille comparative des hébergements",
+   "url": "https://www.ovhcloud.com/fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Moustache Bikes",
+   "product": "Vélos électriques",
+   "proof": [
+    "vélos électriques"
+   ],
+   "pattern": "velos.*electrique",
+   "keywords": "vélos assistance électrique",
+   "gap": "Vélos musculaires et maintenance hors preuve.",
+   "action": "Chercher un lot VAE séparé et vérifier le SAV local.",
+   "method": "Guide de renouvellement de flottes VAE",
+   "url": "https://www.moustachebikes.com/fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Procity",
+   "product": "Mobilier urbain",
+   "proof": [
+    "mobilier urbain"
+   ],
+   "pattern": "mobilier urbain",
+   "keywords": "mobilier urbain fourniture pose",
+   "gap": "Pose et maintenance locales à confirmer.",
+   "action": "Comparer les matériaux et exigences de pose.",
+   "method": "Fiche technique sur le mobilier urbain",
+   "url": "https://www.procity.eu/fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Manutan Collectivités",
+   "product": "Mobilier de restauration scolaire",
+   "proof": [
+    "restauration",
+    "scolaire"
+   ],
+   "pattern": "mobilier de restauration|mobilier scolaire",
+   "keywords": "mobilier scolaire restauration",
+   "gap": "Dimensions et sécurité des équipements à vérifier.",
+   "action": "Contrôler la conformité du mobilier par tranche d’âge.",
+   "method": "Guide d’équipement des cantines",
+   "url": "https://www.manutan-collectivites.fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Manutan Collectivités",
+   "product": "Mobilier de bureau",
+   "proof": [
+    "mobilier de bureau"
+   ],
+   "pattern": "mobilier (de |et de )?bureau",
+   "keywords": "mobilier bureau installation",
+   "gap": "Montage et délais non confirmés.",
+   "action": "Comparer les contraintes de montage sur site.",
+   "method": "Liste de contrôle pour équiper des bureaux",
+   "url": "https://www.manutan-collectivites.fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Canon France",
+   "product": "Imprimantes multifonctions",
+   "proof": [
+    "multifonction"
+   ],
+   "pattern": "photocopieur",
+   "keywords": "photocopieurs multifonctions",
+   "gap": "Location et contrat de maintenance non établis.",
+   "action": "Vérifier les volumes par mois et le coût par page.",
+   "method": "Calculateur de coût par copie",
+   "url": "https://www.canon.fr/business/products/office-printers/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Securitas France",
+   "product": "Surveillance humaine",
+   "proof": [
+    "surveillance humaine"
+   ],
+   "pattern": "gardiennage|surveillance humaine",
+   "keywords": "gardiennage surveillance humaine",
+   "gap": "Qualifications et couverture des sites à contrôler.",
+   "action": "Relever les agréments et horaires exigés.",
+   "method": "Guide des prestations de gardiennage",
+   "url": "https://www.securitas.fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "Onet",
+   "product": "Propreté des locaux",
+   "proof": [
+    "propreté et services"
+   ],
+   "pattern": "nettoyage des locaux",
+   "keywords": "nettoyage locaux entretien",
+   "gap": "Périmètre des prestations et reprise du personnel à étudier.",
+   "action": "Comparer surfaces, fréquences et zones desservies.",
+   "method": "Guide de dimensionnement du nettoyage",
+   "url": "https://www.onet.fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  },
+  {
+   "name": "SUEZ",
+   "product": "Collecte et valorisation de déchets",
+   "proof": [
+    "collecte",
+    "valorisation des déchets"
+   ],
+   "pattern": "collecte.*dechets",
+   "keywords": "collecte déchets valorisation",
+   "gap": "Flux et filières autorisés à confirmer.",
+   "action": "Identifier les déchets exclus et centres de traitement.",
+   "method": "Comparatif des filières de valorisation",
+   "url": "https://www.suez.fr/",
+   "program": null,
+   "terms": null,
+   "rate": null
+  }
+ ],
+ "verified": {
+  "https://www.hubspot.fr/products/crm": true,
+  "https://www.brevo.com/fr/": true,
+  "https://www.hostinger.com/fr/hebergement-web": true,
+  "https://www.ovhcloud.com/fr/": true,
+  "https://www.moustachebikes.com/fr/": true,
+  "https://www.procity.eu/fr/": true,
+  "https://www.manutan-collectivites.fr/": true,
+  "https://www.canon.fr/business/products/office-printers/": true,
+  "https://www.securitas.fr/": true,
+  "https://www.onet.fr/": true,
+  "https://www.suez.fr/": true,
+  "https://www.hubspot.com/partners/affiliates": true,
+  "https://www.brevo.com/partners/affiliates/": true,
+  "https://www.hostinger.com/affiliates": true
+ },
+ "run": "",
+ "focusOK": true
+}

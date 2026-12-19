@@ -1,0 +1,206 @@
+[
+  {
+    "name": "HubSpot",
+    "product": "Logiciel CRM",
+    "proof": [
+      "logiciel crm"
+    ],
+    "pattern": "\\bcrm\\b",
+    "keywords": "CRM marketing déploiement solution",
+    "gap": "La version gratuite ne garantit aucune commission.",
+    "action": "Comparer les fonctions B2C payantes et les exigences RGPD.",
+    "method": "Comparatif des CRM pour équipes marketing",
+    "url": "https://www.hubspot.fr/products/crm",
+    "program": "https://www.hubspot.com/partners/affiliates",
+    "terms": [
+      "30% recurring",
+      "up to 1 year"
+    ],
+    "rate": "30 % récurrents, jusqu’à 1 an sur ventes admissibles"
+  },
+  {
+    "name": "Brevo",
+    "product": "CRM et automatisation marketing",
+    "proof": [
+      "CRM",
+      "marketing"
+    ],
+    "pattern": "\\bcrm\\b",
+    "keywords": "CRM marketing solution",
+    "gap": "Montant public non établi.",
+    "action": "Vérifier la migration et les volumes de contacts.",
+    "method": "Guide de migration CRM",
+    "url": "https://www.brevo.com/fr/",
+    "program": "https://www.brevo.com/partners/affiliates/",
+    "terms": [
+      "fixed commission",
+      "90 days"
+    ],
+    "rate": "Forfait non chiffré par nouveau client admissible, cookie 90 jours"
+  },
+  {
+    "name": "Hostinger",
+    "product": "Hébergement web",
+    "proof": [
+      "hébergement web"
+    ],
+    "pattern": "hebergement.*(internet|web)|web.*hebergement",
+    "keywords": "hébergement web sites internet infogérance",
+    "gap": "Infogérance, localisation et SLA à confirmer.",
+    "action": "Lire le lot hébergement et vérifier les niveaux de service.",
+    "method": "Guide des critères de choix d’un hébergeur",
+    "url": "https://www.hostinger.com/fr/hebergement-web",
+    "program": "https://www.hostinger.com/affiliates",
+    "terms": [
+      "starts at 40",
+      "eligible sale"
+    ],
+    "rate": "À partir de 40 % par vente admissible"
+  },
+  {
+    "name": "OVHcloud",
+    "product": "Hébergement web et cloud",
+    "proof": [
+      "hébergement web"
+    ],
+    "pattern": "hebergement.*(internet|web)|web.*hebergement",
+    "keywords": "hébergement web sites internet cloud",
+    "gap": "Services complémentaires non vérifiés.",
+    "action": "Vérifier la réversibilité et les sauvegardes.",
+    "method": "Grille comparative des hébergements",
+    "url": "https://www.ovhcloud.com/fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Moustache Bikes",
+    "product": "Vélos électriques",
+    "proof": [
+      "vélos électriques"
+    ],
+    "pattern": "velos.*electrique",
+    "keywords": "vélos assistance électrique",
+    "gap": "Vélos musculaires et maintenance hors preuve.",
+    "action": "Chercher un lot VAE séparé et vérifier le SAV local.",
+    "method": "Guide de renouvellement de flottes VAE",
+    "url": "https://www.moustachebikes.com/fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Procity",
+    "product": "Mobilier urbain",
+    "proof": [
+      "mobilier urbain"
+    ],
+    "pattern": "mobilier urbain",
+    "keywords": "mobilier urbain fourniture pose",
+    "gap": "Pose et maintenance locales à confirmer.",
+    "action": "Comparer les matériaux et exigences de pose.",
+    "method": "Fiche technique sur le mobilier urbain",
+    "url": "https://www.procity.eu/fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Manutan Collectivités",
+    "product": "Mobilier de restauration scolaire",
+    "proof": [
+      "restauration",
+      "scolaire"
+    ],
+    "pattern": "mobilier de restauration|mobilier scolaire",
+    "keywords": "mobilier scolaire restauration",
+    "gap": "Dimensions et sécurité des équipements à vérifier.",
+    "action": "Contrôler la conformité du mobilier par tranche d’âge.",
+    "method": "Guide d’équipement des cantines",
+    "url": "https://www.manutan-collectivites.fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Manutan Collectivités",
+    "product": "Mobilier de bureau",
+    "proof": [
+      "mobilier de bureau"
+    ],
+    "pattern": "mobilier (de |et de )?bureau",
+    "keywords": "mobilier bureau installation",
+    "gap": "Montage et délais non confirmés.",
+    "action": "Comparer les contraintes de montage sur site.",
+    "method": "Liste de contrôle pour équiper des bureaux",
+    "url": "https://www.manutan-collectivites.fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Canon France",
+    "product": "Imprimantes multifonctions",
+    "proof": [
+      "multifonction"
+    ],
+    "pattern": "photocopieur",
+    "keywords": "photocopieurs multifonctions",
+    "gap": "Location et contrat de maintenance non établis.",
+    "action": "Vérifier les volumes par mois et le coût par page.",
+    "method": "Calculateur de coût par copie",
+    "url": "https://www.canon.fr/business/products/office-printers/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Securitas France",
+    "product": "Surveillance humaine",
+    "proof": [
+      "surveillance humaine"
+    ],
+    "pattern": "gardiennage|surveillance humaine",
+    "keywords": "gardiennage surveillance humaine",
+    "gap": "Qualifications et couverture des sites à contrôler.",
+    "action": "Relever les agréments et horaires exigés.",
+    "method": "Guide des prestations de gardiennage",
+    "url": "https://www.securitas.fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "Onet",
+    "product": "Propreté des locaux",
+    "proof": [
+      "propreté et services"
+    ],
+    "pattern": "nettoyage des locaux",
+    "keywords": "nettoyage locaux entretien",
+    "gap": "Périmètre des prestations et reprise du personnel à étudier.",
+    "action": "Comparer surfaces, fréquences et zones desservies.",
+    "method": "Guide de dimensionnement du nettoyage",
+    "url": "https://www.onet.fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  },
+  {
+    "name": "SUEZ",
+    "product": "Collecte et valorisation de déchets",
+    "proof": [
+      "collecte",
+      "valorisation des déchets"
+    ],
+    "pattern": "collecte.*dechets",
+    "keywords": "collecte déchets valorisation",
+    "gap": "Flux et filières autorisés à confirmer.",
+    "action": "Identifier les déchets exclus et centres de traitement.",
+    "method": "Comparatif des filières de valorisation",
+    "url": "https://www.suez.fr/",
+    "program": null,
+    "terms": null,
+    "rate": null
+  }
+]
