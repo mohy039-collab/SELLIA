@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate} from './calcul.mjs';
+const input={quantity:"1000",moq:"500",localUnit:"1.2",localExtras:"0",importUnit:"0.7",shipping:"200",insurance:"20",duty:"30",brokerage:"50",nonRecoverableVat:"0",other:"0"};
+test("compare les coûts complets",()=>{const r=calculate(input);assert.equal(r.localTotal,1200);assert.equal(r.importTotal,1000);assert.equal(r.difference,200)});
+test("MOQ",()=>assert.equal(calculate({...input,moq:"1500"}).eligible,false));
+test("frais inconnus",()=>assert.throws(()=>calculate({...input,shipping:""})));
+test("montant invalide",()=>{for(const v of ["-1","NaN","Infinity","1e3","0x20"]) assert.throws(()=>calculate({...input,shipping:v}));});
+test("prix locaux moins chers",()=>assert.equal(calculate({...input,shipping:"500"}).recommendation,"local_moins_cher"));
+test("égalité",()=>assert.equal(calculate({...input,shipping:"400"}).recommendation,"equivalent"));
+test("prix inférieur au centime",()=>assert.equal(calculate({...input,importUnit:"0.705"}).importTotal,1005));
+test("quantité entière",()=>assert.throws(()=>calculate({...input,quantity:"1.5"})));
+test("virgule",()=>assert.equal(calculate({...input,importUnit:"0,7"}).importTotal,1000));

@@ -1,0 +1,88 @@
+{
+  "observe_utc": "2026-12-19T23:10:55.480988+00:00",
+  "contacts": 0,
+  "intentions_confirmees": 0,
+  "prospects_affilies": 0,
+  "resultats": [
+    {
+      "naf": "47.91A",
+      "secteur": "Vente à distance généraliste",
+      "zone": "France",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=47.91A&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 10000,
+      "statut": "observe",
+      "possiblement_plafonne": true
+    },
+    {
+      "naf": "47.91B",
+      "secteur": "Vente à distance spécialisée",
+      "zone": "France",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=47.91B&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 10000,
+      "statut": "observe",
+      "possiblement_plafonne": true
+    },
+    {
+      "naf": "47.62Z",
+      "secteur": "Journaux et papeterie",
+      "zone": "France",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=47.62Z&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 3495,
+      "statut": "observe",
+      "possiblement_plafonne": false
+    },
+    {
+      "naf": "46.49Z",
+      "secteur": "Grossistes autres biens domestiques",
+      "zone": "France",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=46.49Z&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 10000,
+      "statut": "observe",
+      "possiblement_plafonne": true
+    },
+    {
+      "naf": "47.91A",
+      "secteur": "Vente à distance généraliste",
+      "zone": "Jura (39)",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=47.91A&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1&departement=39",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 19,
+      "statut": "observe",
+      "possiblement_plafonne": false
+    },
+    {
+      "naf": "47.91B",
+      "secteur": "Vente à distance spécialisée",
+      "zone": "Jura (39)",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=47.91B&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1&departement=39",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 56,
+      "statut": "observe",
+      "possiblement_plafonne": false
+    },
+    {
+      "naf": "47.62Z",
+      "secteur": "Journaux et papeterie",
+      "zone": "Jura (39)",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=47.62Z&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1&departement=39",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 9,
+      "statut": "observe",
+      "possiblement_plafonne": false
+    },
+    {
+      "naf": "46.49Z",
+      "secteur": "Grossistes autres biens domestiques",
+      "zone": "Jura (39)",
+      "source": "https://recherche-entreprises.api.gouv.fr/search?activite_principale=46.49Z&etat_administratif=A&nature_juridique=5499%2C5710&per_page=1&departement=39",
+      "nature": "sociétés actives dans deux catégories juridiques; aucune intention d'achat",
+      "total_reponse": 61,
+      "statut": "observe",
+      "possiblement_plafonne": false
+    }
+  ]
+}

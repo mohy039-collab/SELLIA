@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculer le coût réel de vos achats en gros | SELLIA</title>
+<meta name="description" content="Comparez le coût total livré d'une commande en gros avec un fournisseur local et un fournisseur international.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="style.css"></head>
+<body><main><header><span class="brand">SELLIA</span><span class="tag">Outil d'étude</span></header>
+<h1>Vos achats en gros, au vrai coût.</h1>
+<p>Comparez deux devis en euros, transport, douane et frais inclus. Aucun compte nécessaire.</p>
+<p class="notice">Prototype local : les données restent dans votre navigateur. Aucun fournisseur contacté, aucune commission.</p>
+<form id="calc"><section class="quantity"><h2>Commande</h2><label>Nombre d'unités<input name="quantity" type="number" min="1" max="1000000" step="1" required></label><label>Minimum de commande à l'import<input name="moq" type="number" min="1" max="1000000" step="1" required></label></section>
+<div class="columns"><section><h2>Fournisseur local / UE</h2><label>Prix unitaire (€)<input name="localUnit" inputmode="decimal" required></label><label>Frais locaux totaux (€)<input name="localExtras" inputmode="decimal" required></label></section>
+<section><h2>Fournisseur international</h2><label>Prix unitaire converti en €<input name="importUnit" inputmode="decimal" required></label><label>Transport (€)<input name="shipping" inputmode="decimal" required></label><label>Assurance (€)<input name="insurance" inputmode="decimal" required></label><label>Droits de douane estimés (€)<input name="duty" inputmode="decimal" required></label><label>Dédouanement (€)<input name="brokerage" inputmode="decimal" required></label><label>TVA non récupérable (€)<input name="nonRecoverableVat" inputmode="decimal" required></label><label>Autres frais (€)<input name="other" inputmode="decimal" required></label></section></div>
+<p class="hint">Saisissez 0 uniquement lorsqu'un frais est effectivement nul. Utilisez la même base de TVA pour les deux devis et un taux de change documenté.</p>
+<button type="submit">Comparer les coûts</button></form>
+<section id="result" hidden aria-live="polite"></section><p id="error" role="alert"></p>
+<button id="download" type="button" hidden>Enregistrer mon comparatif</button>
+<details><summary>Comment préparer une demande de prix ?</summary><ul><li>Définissez dimensions, matière, quantité et quantité minimale.</li><li>Demandez un prix, le lieu de livraison, l'incoterm, le délai et un échantillon.</li><li>Vérifiez les obligations douanières, environnementales, fiscales et la conformité du produit.</li></ul></details>
+</main><script type="module" src="ui.mjs"></script></body></html>
