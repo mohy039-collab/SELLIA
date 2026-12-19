@@ -1,1 +1,65 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SELLIA</title><style>*{box-sizing:border-box}body{margin:0;background:#101820;color:#f4f7f8;font:17px system-ui}main{max-width:620px;margin:auto;padding:28px 20px}h1{color:#61e5c4;letter-spacing:3px}section{background:#1c2933;border-radius:16px;padding:20px;margin:20px 0}label{display:block;margin:16px 0 6px}select,input,button{width:100%;padding:14px;font:inherit;border-radius:10px;border:1px solid #52636c}button{background:#61e5c4;color:#10221e;font-weight:bold;margin-top:20px}small{color:#b6c6cf}article{padding:14px 0;border-top:1px solid #52636c}</style><main><h1>SELLIA</h1><small>PROTOTYPE · Aucune vente réelle</small><h2>Que recherchez-vous ?</h2><p>Découvrez comment SELLIA pourrait sélectionner des offres selon votre budget.</p><section><form id="f"><label for="cat">Catégorie</label><select id="cat"><option>Informatique</option><option>Audio</option><option>Électroménager</option></select><label for="budget">Budget maximal (€)</label><input id="budget" type="number" min="1" max="100000" value="200" required><button>Rechercher des exemples</button></form></section><section id="out" hidden aria-live="polite"></section><small>Exemples fictifs, sans vendeur réel, sans achat, sans collecte de coordonnées. Aucun moteur IA connecté.</small></main><script>const data={Informatique:[['Clavier',49],['Écran',179],['Ordinateur',699]],Audio:[['Écouteurs',59],['Barre de son',199],['Casque',129]],'Électroménager':[['Cafetière',89],['Aspirateur',149],['Robot cuisine',299]]};document.querySelector('#f').onsubmit=e=>{e.preventDefault();const o=document.querySelector('#out');o.hidden=false;o.replaceChildren();const h=document.createElement('h2');h.textContent='Résultats simulés';o.append(h);const items=data[document.querySelector('#cat').value].filter(x=>x[1]<=Number(document.querySelector('#budget').value));if(!items.length)o.append('Aucun exemple dans ce budget.');for(const [name,price] of items){const a=document.createElement('article');a.textContent=name+' — '+price+' € (fictif)';o.append(a);}};</script></html>
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#090e18" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>SELLIA · Tableau de bord</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong
+          ><svg viewBox="0 0 36 36">
+            <path
+              d="M33 5H13L4 14l6 6h13l-6 6H5M3 31h19l10-10-6-6H13l5-5h12"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          >SELLIA</strong
+        ><select aria-label="Mode">
+          <option>Observation</option>
+          <option>Simulation</option>
+          <option disabled>Production · verrouillée</option>
+        </select>
+      </div>
+    </header>
+    <main>
+      <small id="scope"></small>
+      <h1>Tableau de bord</h1>
+      <section class="hero">
+        <canvas width="760" height="330" aria-hidden="true"></canvas>
+        <div class="front">
+          <small>ÉTAT DU MOTEUR</small>
+          <h2 id="status"></h2>
+          <p id="info"></p>
+          <div id="controls">
+            <button>▶　Démarrer</button><button>Ⅱ　Pause</button
+            ><button>■　Arrêter</button>
+          </div>
+        </div>
+      </section>
+      <p id="notice"></p>
+      <nav>
+        <button>Vue d’ensemble</button><button>Résultats</button
+        ><button>Finances</button><button>Journal</button
+        ><button>Autorisations</button>
+      </nav>
+      <div id="content"></div>
+      <footer>
+        Production verrouillée · Budget autorisé 0 € · Aucun contact externe
+      </footer>
+    </main>
+    <dialog>
+      <button id="close">Fermer</button>
+      <div id="detail"></div>
+    </dialog>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
