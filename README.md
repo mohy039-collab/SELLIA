@@ -1,31 +1,27 @@
-# SELLIA
+# SELLIA · Observation commerciale
 
-[Tableau de bord en français](https://mohy039-collab.github.io/SELLIA/)
+[Application publique](https://mohy039-collab.github.io/SELLIA/) · [Journal GitHub Actions](https://github.com/mohy039-collab/SELLIA/actions/workflows/veille.yml)
 
-Développement non commercial. Aucun compte, secret, contact, lien affilié ou paiement. Les six traitements sont déterministes. Aucun modèle génératif ni API payante. Le navigateur n’est pas une frontière de confiance. Les résultats locaux sont modifiables et ne constituent pas une preuve de vente.
+Le site public présente des analyses de sources publiques sans données de compte. Les douze dossiers relus sont dans dossiers.json. Chaque avis a une date limite et peut être modifié ou retiré. Toujours lire l’avis officiel et ses rectificatifs. Aucun accès aux contacts, envoi, achat, paiement, formulaire de candidature ni lien affilié. L’onglet Simulation ne pilote pas le serveur hébergé.
 
-## Deux exécutions indépendantes
+## Fonctionnement quotidien
 
-- Pages sert index.html, style.css, app.mjs, engine.mjs et sources.json. Chrome récent, stockage local et Web Locks requis. Démarrer lance un cycle dans le mode affiché. Seul un onglet ouvert peut avancer, avec suspension possible en arrière-plan. Les données persistent sur cet appareil jusqu’à effacement du stockage. Le mode Observation relit le dernier instantané disponible. Arrêter annule les deux files de cet appareil, les rapports restent consultables.
-- Serveur privé avec Node 24 et curl. Depuis ce dossier, lancer `node server.mjs`, puis ouvrir http://127.0.0.1:8787/ sur la même machine. Le serveur lit les séries npm au démarrage de chaque cycle d’observation. Les deux modes peuvent tourner indépendamment. Le processus doit rester lancé. SQLite conserve les états et les tâches dans ~/.sellia/state.db. Pour sauvegarder, arrêter le processus puis copier ce fichier hors dépôt. Pour restaurer, replacer la copie à cet emplacement avant de relancer. Ne jamais exposer ce serveur sans authentification et HTTPS. Pages ne commande pas ce serveur.
-- GitHub Actions pourrait actualiser l’instantané public par lots sous réserve des paramètres et quotas. Aucune exécution planifiée distante configurée. Un ordinateur existant allumé peut héberger le processus, avec consommation électrique. Aucune offre permanente gratuite vérifiée.
- 
-## Fonctionnement
+Le workflow veille.yml exécute veille.py à 05 h 27 UTC sur un runner Linux standard, également à la demande et après modification du moteur ou de son catalogue. Depuis la page Actions du workflow, choisir Run workflow pour lancer ou Disable workflow pour suspendre. Annuler séparément une exécution déjà en cours. Aucun secret à configurer, seul le jeton éphémère GitHub sert à écrire le bulletin. Conserver le dépôt public. L’exécution est conditionnée au dépôt public SELLIA et à main. Aucun artefact payant.
 
-Un cycle se répète 24 h après sa réussite. Trois essais maximum en cas d’erreur. Dernier cycle complet conservé, 150 événements et 90 rapports UTC par mode. Une interruption peut répéter une lecture publique sans créer de nouvelle vente. La simulation classe les produits par commission unitaire pondérée par fiabilité et divisée par concurrence. La recommandation minimise le prix sous budget. La prévision suppose une vente de chaque offre recommandée. Aucun registre de ventes réel connecté.
+L’agent acheteurs interroge [l’API ouverte BOAMP](https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/information/) de la DILA. Trois recherches et une recherche ciblée de 100 avis maximum chacune, avec échéance future, dédoublonnage par identifiant et exclusion partielle des faux positifs. Les titres servent au calcul en mémoire. Les informations publiées automatiquement se limitent aux références, dates, scores, catalogue public et état de la collecte. Les noms d’organismes des dossiers sont relus manuellement. Aucun attributaire ou soumissionnaire supposé.
 
-Observation compare les deux dernières semaines de téléchargements des paquets npm react, three, leaflet et chart.js. Les installations automatiques comptent. Les liens de preuve spécifient la période. Ces indices ne mesurent ni demande solvable ni rentabilité. Le classement décroissant sert à prioriser une vérification humaine. La démo antérieure reste dans le commit 79424d1.
+L’agent vendeurs vérifie les mentions de douze offres présélectionnées et de trois pages d’affiliation. Il ne découvre pas seul de nouvelles entreprises. Vérifier manuellement les changements de barème et exclusions. Les liens ne portent aucun identifiant commercial. HubSpot distingue son affiliation éditoriale de l’apport direct de clients. Brevo exige un site avec trafic et un courriel professionnel. Les taux Hostinger varient selon les ventes admissibles. Aucun de ces programmes ne prouve qu’une consultation publique rapporte une commission.
 
-## Accès commerciaux bloqués
+Les règles lexicales limitent les candidats. Un modèle TF-IDF binaire ajusté à chaque collecte les trie par similarité cosinus. Les compteurs de correspondances passées décroissent avec un facteur 0,8. Une correspondance avec programme documenté reçoit quatre points supplémentaires. Un bonus d’exploration favorise les secteurs moins ciblés. La recherche suivante choisit parmi trois thèmes. Un avis récurrent peut influencer plusieurs cycles. L’apprentissage porte sur la couverture documentaire, aucune conversion réelle n’est connue.
 
-Avant toute intégration Awin, Affilae, Effinity ou programme direct, vérifier séparément l’éligibilité, les coûts, les droits de réutilisation du catalogue, les canaux permis et les règles d’attribution et d’annulation. Aucun compte ni droit API vérifié. Prévoir un adaptateur serveur par réseau et une clé unique réseau + transaction, avec preuve distincte du versement. Ne pas transférer ces données vers Pages. Une validation juridique, administrative et technique et une décision explicite du propriétaire sont nécessaires. Aucun commutateur de production fonctionnel.
+La branche bulletin conserve les cycles successifs. Le site lit son feed.json via raw.githubusercontent.com, avec repli sur la copie intégrée de main. Un cache peut retarder l’affichage. En cas d’échec d’une recherche principale ou de chute sous dix correspondances après un bulletin plus fourni, le moteur conserve le dernier bulletin. Surveiller sa date et les échecs dans Actions. Une page fournisseur indisponible peut retirer des correspondances. Les dossiers archivés restent consultables.
+
+## Hébergement et IA à coût nul
+
+- [GitHub Actions](https://docs.github.com/en/billing/concepts/product-billing/github-actions) offre les runners standard des dépôts publics. Plafond du job fixé à 9 minutes, [limite de la plateforme](https://docs.github.com/en/actions/reference/limits) de 6 h par job hébergé. [Cron](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) au minimum toutes les 5 minutes, retards ou abandons possibles, désactivation possible après 60 jours sans activité. Aucun service permanent garanti.
+- [Cloudflare Workers Free](https://developers.cloudflare.com/workers/platform/limits/) indique 100 000 requêtes par jour, 50 sous-requêtes par invocation et 10 ms CPU par déclenchement Cron. Marge insuffisante pour garantir cette analyse Python et HTML sans adaptation.
+- [Qwen via Ollama](https://ollama.com/library/qwen2.5) nécessite hébergement, mémoire et calcul. [Gemini API](https://ai.google.dev/gemini-api/docs/rate-limits) dépend des quotas du modèle et du projet, d’une clé et de conditions de traitement externes. Aucun compte ouvert. Le modèle statistique local fonctionne sans API IA et ne génère pas d’avis inventés.
 
 ## Vérification
 
-`node --test` exécute les tests moteur. Avec Playwright Python et Chromium installés, `python mobile.py https://mohy039-collab.github.io/SELLIA/` teste une session isolée et produit deux captures. Sur serveur local utiliser uniquement une base de test, le scénario modifie les files.
-
-## Actualisation et modèle
-
-Sur Pages, moteur arrêté, « Actualiser depuis npm » lit directement les quatre séries publiques sans identifiants. Comme pour toute requête web, le fournisseur voit l’adresse IP de connexion. Le dernier instantané valide est conservé dans le navigateur. Démarrer ensuite le cycle. Le modèle local ajuste une droite sur quatre totaux hebdomadaires et extrapole le cinquième. La projection de téléchargements est expérimentale et sans valeur financière. Aucun achat ni décision commerciale automatisé.
-
-Pour tester la reprise, port 8787 libre, lancer `node integration.mjs`. Le test crée une base temporaire, vérifie les refus HTTP et interrompt son propre serveur en cours de simulation avant redémarrage.
+Python 3.11+ et curl suffisent pour la collecte. Lancer python3 veille.py dans une copie de travail pour recalculer le bulletin. Les tests hors réseau se lancent avec python3 -m unittest et node engine.test.mjs. Le test mobile nécessite Playwright Python et Chromium, puis python3 mobile.py https://mohy039-collab.github.io/SELLIA/. L’ancien moteur de simulation reste accessible par simulation.html. Le serveur SQLite de phase 1 est distinct du workflow et ne doit pas être exposé publiquement.
