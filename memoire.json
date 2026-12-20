@@ -29,9 +29,71 @@
       "attempts": 1,
       "total": 1,
       "after": 1798369018
+    },
+    "travel:Pompeii": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800218221
     }
   },
   "events": [
+    {
+      "time": 1797799021,
+      "run": "50676843386",
+      "topic": "travel:Pompeii",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Pompeii&filter=total&fromdate=1766263021&todate=1797799021",
+      "control": {
+        "name": "Hostinger",
+        "time": 1797799021,
+        "url": "https://www.hostinger.com/legal/affiliate-program-agreement",
+        "markers": [
+          "$300",
+          "3 approved conversions",
+          "$100"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798403821
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": null
+        },
+        {
+          "id": "3731POMPSORR",
+          "sujet": "Pompéi et côte amalfitaine depuis Rome",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "5.92 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "3731POMPSORR",
+      "angle": "comparatif",
+      "frein": "prix",
+      "total": 0
+    },
     {
       "time": 1797764218,
       "run": "50616122713",
@@ -368,11 +430,11 @@
       "questions": null
     },
     {
-      "id": "3731POMPSORR",
-      "sujet": "Pompéi et côte amalfitaine depuis Rome",
+      "id": "15932P95",
+      "sujet": "Sagrada Família avec guide",
       "programme": "Viator",
       "reservation": true,
-      "commission": "5.92 EUR",
+      "commission": "4.32 EUR",
       "questions": null
     },
     {
@@ -445,6 +507,18 @@
       ],
       "result": "Lecture indisponible",
       "next": 1798369018
+    },
+    "Hostinger": {
+      "name": "Hostinger",
+      "time": 1797799021,
+      "url": "https://www.hostinger.com/legal/affiliate-program-agreement",
+      "markers": [
+        "$300",
+        "3 approved conversions",
+        "$100"
+      ],
+      "result": "Mentions retrouvées",
+      "next": 1798403821
     }
   },
   "acquisition": {
@@ -501,12 +575,30 @@
       "term": "shopify",
       "total": 1,
       "after": 1798369023
+    },
+    "voyage-1": {
+      "time": 1797799027,
+      "sector": "voyage",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=louvre&q=tickets&filter=total&fromdate=1734727027&todate=1797799027",
+      "title": "louvre",
+      "term": "tickets",
+      "total": 0,
+      "after": 1800218227
+    },
+    "seo-1": {
+      "time": 1797799027,
+      "sector": "seo",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=semrush&q=cost&filter=total&fromdate=1734727027&todate=1797799027",
+      "title": "semrush",
+      "term": "cost",
+      "total": 0,
+      "after": 1800218227
     }
   },
   "veille_marches": {
-    "date": 1797764223,
-    "total_brut": 19,
-    "echantillon": 19,
+    "date": 1797799027,
+    "total_brut": 20,
+    "echantillon": 20,
     "pistes": {
       "26-114493": {
         "marche": "Traduction",
@@ -572,10 +664,11 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Sécurité",
+    "priorite_recherche": "Traduction",
     "recherche": {
       "Web": 1797720784,
-      "Sécurité": 1797764223
+      "Sécurité": 1797764223,
+      "Traduction": 1797799027
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
