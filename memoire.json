@@ -24,9 +24,70 @@
       "attempts": 1,
       "total": 2,
       "after": 1798325579
+    },
+    "travel:Paris": {
+      "attempts": 1,
+      "total": 1,
+      "after": 1798369018
     }
   },
   "events": [
+    {
+      "time": 1797764218,
+      "run": "50616122713",
+      "topic": "travel:Paris",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Paris&filter=total&fromdate=1766228218&todate=1797764218",
+      "control": {
+        "name": "DataCamp",
+        "time": 1797764218,
+        "url": "https://www.datacamp.com/affiliates/terms-and-conditions",
+        "markers": [
+          "7.5-25%",
+          "15-80%"
+        ],
+        "result": "Lecture indisponible",
+        "next": 1798369018
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": null
+        },
+        {
+          "id": "46018P3",
+          "sujet": "Paris en une journée",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "7.92 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "46018P3",
+      "angle": "comparatif",
+      "frein": "prix",
+      "total": 1
+    },
     {
       "time": 1797720779,
       "run": "50550324874",
@@ -307,11 +368,11 @@
       "questions": null
     },
     {
-      "id": "46018P3",
-      "sujet": "Paris en une journée",
+      "id": "3731POMPSORR",
+      "sujet": "Pompéi et côte amalfitaine depuis Rome",
       "programme": "Viator",
       "reservation": true,
-      "commission": "7.92 EUR",
+      "commission": "5.92 EUR",
       "questions": null
     },
     {
@@ -373,6 +434,17 @@
       ],
       "result": "Mentions retrouvées",
       "next": 1798325579
+    },
+    "DataCamp": {
+      "name": "DataCamp",
+      "time": 1797764218,
+      "url": "https://www.datacamp.com/affiliates/terms-and-conditions",
+      "markers": [
+        "7.5-25%",
+        "15-80%"
+      ],
+      "result": "Lecture indisponible",
+      "next": 1798369018
     }
   },
   "acquisition": {
@@ -411,10 +483,28 @@
       "term": "tools",
       "total": 4,
       "after": 1798325584
+    },
+    "web-1": {
+      "time": 1797764223,
+      "sector": "web",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=migration&q=hosting&filter=total&fromdate=1734692223&todate=1797764223",
+      "title": "migration",
+      "term": "hosting",
+      "total": 1,
+      "after": 1798369023
+    },
+    "vente-1": {
+      "time": 1797764223,
+      "sector": "vente",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=woocommerce&q=shopify&filter=total&fromdate=1734692223&todate=1797764223",
+      "title": "woocommerce",
+      "term": "shopify",
+      "total": 1,
+      "after": 1798369023
     }
   },
   "veille_marches": {
-    "date": 1797720784,
+    "date": 1797764223,
     "total_brut": 19,
     "echantillon": 19,
     "pistes": {
@@ -482,9 +572,10 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "Sécurité",
     "recherche": {
-      "Web": 1797720784
+      "Web": 1797720784,
+      "Sécurité": 1797764223
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
