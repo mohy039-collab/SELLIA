@@ -39,9 +39,70 @@
       "attempts": 1,
       "total": 0,
       "after": 1800278242
+    },
+    "travel:Barcelona airport": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800315671
     }
   },
   "events": [
+    {
+      "time": 1797896471,
+      "run": "50927448816",
+      "topic": "travel:Barcelona airport",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Barcelona+airport&filter=total&fromdate=1766360471&todate=1797896471",
+      "control": {
+        "name": "Skillshare",
+        "time": 1797896471,
+        "url": "https://www.skillshare.com/en/affiliates",
+        "markers": [
+          "20%",
+          "$34"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798501271
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": null
+        },
+        {
+          "id": "101036P4",
+          "sujet": "Arrivée à l’aéroport de Barcelone",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "2.4 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "101036P4",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 0
+    },
     {
       "time": 1797859042,
       "run": "50809179140",
@@ -491,19 +552,19 @@
       "questions": null
     },
     {
-      "id": "101036P4",
-      "sujet": "Arrivée à l’aéroport de Barcelone",
-      "programme": "Viator",
-      "reservation": true,
-      "commission": "2.4 EUR",
-      "questions": null
-    },
-    {
       "id": "Kinsta",
       "sujet": "Agences WordPress",
       "programme": "Kinsta",
       "reservation": false,
       "commission": "50.0 USD",
+      "questions": null
+    },
+    {
+      "id": "Bluehost",
+      "sujet": "Créateurs WordPress",
+      "programme": "Bluehost",
+      "reservation": false,
+      "commission": "65.0 USD",
       "questions": null
     }
   ],
@@ -591,6 +652,17 @@
       ],
       "result": "Lecture indisponible",
       "next": 1798463842
+    },
+    "Skillshare": {
+      "name": "Skillshare",
+      "time": 1797896471,
+      "url": "https://www.skillshare.com/en/affiliates",
+      "markers": [
+        "20%",
+        "$34"
+      ],
+      "result": "Mentions retrouvées",
+      "next": 1798501271
     }
   },
   "acquisition": {
@@ -683,21 +755,31 @@
       "term": "payment",
       "total": 0,
       "after": 1800278245
+    },
+    "voyage-2": {
+      "time": 1797896476,
+      "sector": "voyage",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=paris&q=guided+tour&filter=total&fromdate=1734824476&todate=1797896476",
+      "title": "paris",
+      "term": "guided tour",
+      "total": 0,
+      "after": 1800315676
+    },
+    "seo-2": {
+      "time": 1797896476,
+      "sector": "seo",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=seo&q=audit&filter=total&fromdate=1734824476&todate=1797896476",
+      "title": "seo",
+      "term": "audit",
+      "total": 0,
+      "after": 1800315676
     }
   },
   "veille_marches": {
-    "date": 1797859045,
-    "total_brut": 18,
-    "echantillon": 18,
+    "date": 1797896476,
+    "total_brut": 17,
+    "echantillon": 17,
     "pistes": {
-      "26-105287": {
-        "marche": "Web",
-        "fin": "2026-12-21T14:00:00+00:00"
-      },
-      "26-111603": {
-        "marche": "Création",
-        "fin": "2026-12-21T16:00:00+00:00"
-      },
       "26-112002": {
         "marche": "Web",
         "fin": "2027-01-06T12:00:00+00:00"
@@ -741,19 +823,19 @@
     },
     "demande": {
       "CRM": 1,
-      "Web": 7,
+      "Web": 6,
       "Courriel": 0,
       "Commerce": 0,
       "Visibilité": 0,
-      "Création": 1,
+      "Création": 0,
       "Sécurité": 2,
       "Formation": 0,
       "Traduction": 1
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "Sécurité",
     "recherche": {
       "Web": 1797859045,
-      "Sécurité": 1797764223,
+      "Sécurité": 1797896476,
       "Traduction": 1797799027
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
