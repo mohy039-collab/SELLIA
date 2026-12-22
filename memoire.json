@@ -49,9 +49,70 @@
       "attempts": 1,
       "total": 0,
       "after": 1800363063
+    },
+    "travel:Warner Bros": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800396770
     }
   },
   "events": [
+    {
+      "time": 1797977570,
+      "run": "51183409825",
+      "topic": "travel:Warner Bros",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Warner+Bros&filter=total&fromdate=1766441570&todate=1797977570",
+      "control": {
+        "name": "Printful",
+        "time": 1797977570,
+        "url": "https://www.printful.com/affiliates",
+        "markers": [
+          "10%",
+          "12 months"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798582370
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        },
+        {
+          "id": "2452POTTER",
+          "sujet": "Studios Warner près de Londres",
+          "programme": "Viator",
+          "reservation": false,
+          "commission": "8.95 EUR",
+          "questions": null
+        }
+      ],
+      "dossier": "2452POTTER",
+      "angle": "comparatif",
+      "frein": "disponibilité",
+      "total": 0
+    },
     {
       "time": 1797943863,
       "run": "51061911487",
@@ -621,11 +682,11 @@
       "questions": null
     },
     {
-      "id": "2452POTTER",
-      "sujet": "Studios Warner près de Londres",
+      "id": "3731LOUVRE",
+      "sujet": "Visite guidée du Louvre",
       "programme": "Viator",
       "reservation": false,
-      "commission": "8.95 EUR",
+      "commission": "5.2 EUR",
       "questions": null
     }
   ],
@@ -735,6 +796,17 @@
       ],
       "result": "Mentions retrouvées",
       "next": 1798548663
+    },
+    "Printful": {
+      "name": "Printful",
+      "time": 1797977570,
+      "url": "https://www.printful.com/affiliates",
+      "markers": [
+        "10%",
+        "12 months"
+      ],
+      "result": "Mentions retrouvées",
+      "next": 1798582370
     }
   },
   "acquisition": {
@@ -848,9 +920,9 @@
     }
   },
   "veille_marches": {
-    "date": 1797943869,
-    "total_brut": 19,
-    "echantillon": 19,
+    "date": 1797977575,
+    "total_brut": 21,
+    "echantillon": 21,
     "pistes": {
       "26-112002": {
         "marche": "Web",
@@ -888,6 +960,10 @@
         "marche": "CRM",
         "fin": "2027-01-22T12:00:00+00:00"
       },
+      "26-124224": {
+        "marche": "CRM",
+        "fin": "2027-01-22T12:00:00+00:00"
+      },
       "26-124019": {
         "marche": "Web",
         "fin": "2027-01-25T12:00:00+00:00"
@@ -899,10 +975,14 @@
       "26-124016": {
         "marche": "Commerce",
         "fin": "2027-01-29T12:00:00+00:00"
+      },
+      "26-124083": {
+        "marche": "Traduction",
+        "fin": "2027-01-29T12:00:00+00:00"
       }
     },
     "demande": {
-      "CRM": 1,
+      "CRM": 2,
       "Web": 7,
       "Courriel": 0,
       "Commerce": 1,
@@ -910,11 +990,11 @@
       "Création": 0,
       "Sécurité": 2,
       "Formation": 0,
-      "Traduction": 1
+      "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Web",
     "recherche": {
-      "Web": 1797859045,
+      "Web": 1797977575,
       "Sécurité": 1797896476,
       "Traduction": 1797799027,
       "CRM": 1797943869
