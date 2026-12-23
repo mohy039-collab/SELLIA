@@ -54,9 +54,70 @@
       "attempts": 1,
       "total": 0,
       "after": 1800396770
+    },
+    "travel:Louvre": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800448221
     }
   },
   "events": [
+    {
+      "time": 1798029021,
+      "run": "51332576669",
+      "topic": "travel:Louvre",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Louvre&filter=total&fromdate=1766493021&todate=1798029021",
+      "control": {
+        "name": "Razer",
+        "time": 1798029021,
+        "url": "https://www.razer.com/affiliate",
+        "markers": [
+          "15%",
+          "14-day"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798633821
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        },
+        {
+          "id": "3731LOUVRE",
+          "sujet": "Visite guidée du Louvre",
+          "programme": "Viator",
+          "reservation": false,
+          "commission": "5.2 EUR",
+          "questions": null
+        }
+      ],
+      "dossier": "3731LOUVRE",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 0
+    },
     {
       "time": 1797977570,
       "run": "51183409825",
@@ -682,11 +743,11 @@
       "questions": null
     },
     {
-      "id": "3731LOUVRE",
-      "sujet": "Visite guidée du Louvre",
+      "id": "3731VATICAN",
+      "sujet": "Musées du Vatican et chapelle Sixtine",
       "programme": "Viator",
       "reservation": false,
-      "commission": "5.2 EUR",
+      "commission": "4.72 EUR",
       "questions": null
     }
   ],
@@ -807,6 +868,17 @@
       ],
       "result": "Mentions retrouvées",
       "next": 1798582370
+    },
+    "Razer": {
+      "name": "Razer",
+      "time": 1798029021,
+      "url": "https://www.razer.com/affiliate",
+      "markers": [
+        "15%",
+        "14-day"
+      ],
+      "result": "Mentions retrouvées",
+      "next": 1798633821
     }
   },
   "acquisition": {
@@ -920,7 +992,7 @@
     }
   },
   "veille_marches": {
-    "date": 1797977575,
+    "date": 1798029028,
     "total_brut": 21,
     "echantillon": 21,
     "pistes": {
@@ -992,11 +1064,11 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "Traduction",
     "recherche": {
       "Web": 1797977575,
       "Sécurité": 1797896476,
-      "Traduction": 1797799027,
+      "Traduction": 1798029028,
       "CRM": 1797943869
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
