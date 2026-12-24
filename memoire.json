@@ -69,9 +69,44 @@
       "attempts": 1,
       "total": 2,
       "after": 1798720730
+    },
+    "webmasters:Kinsta": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800569043
     }
   },
   "events": [
+    {
+      "time": 1798149843,
+      "run": "51674997796",
+      "topic": "webmasters:Kinsta",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=Kinsta&filter=total&fromdate=1766613843&todate=1798149843",
+      "control": null,
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        },
+        {
+          "id": "Kinsta",
+          "sujet": "Agences WordPress",
+          "programme": "Kinsta",
+          "reservation": false,
+          "commission": "50.0 USD",
+          "questions": null
+        }
+      ],
+      "dossier": "Kinsta",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 0
+    },
     {
       "time": 1798115930,
       "run": "51586714723",
@@ -840,14 +875,6 @@
       "reservation": true,
       "commission": "6.8 EUR",
       "questions": null
-    },
-    {
-      "id": "Kinsta",
-      "sujet": "Agences WordPress",
-      "programme": "Kinsta",
-      "reservation": false,
-      "commission": "50.0 USD",
-      "questions": null
     }
   ],
   "snapshot": {
@@ -1114,7 +1141,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798115934,
+    "date": 1798149849,
     "total_brut": 23,
     "echantillon": 23,
     "pistes": {
@@ -1190,12 +1217,12 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "CRM",
     "recherche": {
       "Web": 1798115934,
       "Sécurité": 1798063212,
       "Traduction": 1798029028,
-      "CRM": 1797943869
+      "CRM": 1798149849
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
