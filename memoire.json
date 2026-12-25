@@ -74,9 +74,36 @@
       "attempts": 1,
       "total": 0,
       "after": 1800569043
+    },
+    "travel:Versailles": {
+      "attempts": 1,
+      "total": 0,
+      "after": 1800620717
     }
   },
   "events": [
+    {
+      "time": 1798201517,
+      "run": "51784651834",
+      "topic": "travel:Versailles",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Versailles&filter=total&fromdate=1766665517&todate=1798201517",
+      "control": null,
+      "ai": true,
+      "options": [
+        {
+          "id": "67584P2",
+          "sujet": "Versailles depuis Paris",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "6.8 EUR",
+          "questions": null
+        }
+      ],
+      "dossier": "67584P2",
+      "angle": "simulation",
+      "frein": "prix",
+      "total": 0
+    },
     {
       "time": 1798149843,
       "run": "51674997796",
@@ -867,16 +894,7 @@
       "total": 2
     }
   ],
-  "next": [
-    {
-      "id": "67584P2",
-      "sujet": "Versailles depuis Paris",
-      "programme": "Viator",
-      "reservation": true,
-      "commission": "6.8 EUR",
-      "questions": null
-    }
-  ],
+  "next": [],
   "snapshot": {
     "67584P2": 680,
     "46018P3": 792,
@@ -1141,7 +1159,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798149849,
+    "date": 1798201522,
     "total_brut": 23,
     "echantillon": 23,
     "pistes": {
@@ -1217,11 +1235,11 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Traduction",
     "recherche": {
       "Web": 1798115934,
       "Sécurité": 1798063212,
-      "Traduction": 1798029028,
+      "Traduction": 1798201522,
       "CRM": 1798149849
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
