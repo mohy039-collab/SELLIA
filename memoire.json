@@ -6,9 +6,9 @@
       "after": 1798309496
     },
     "webmasters:Shopify": {
-      "attempts": 1,
+      "attempts": 2,
       "total": 1,
-      "after": 1798309558
+      "after": 1798923552
     },
     "webmasters:Semrush": {
       "attempts": 1,
@@ -82,6 +82,39 @@
     }
   },
   "events": [
+    {
+      "time": 1798318752,
+      "run": "52007773984",
+      "topic": "webmasters:Shopify",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=Shopify&filter=total&fromdate=1766782752&todate=1798318752",
+      "control": {
+        "name": "Shopify",
+        "time": 1798318752,
+        "url": "https://help.shopify.com/en/affiliates/earnings",
+        "markers": [
+          "France (FR)",
+          "150 USD",
+          "full price"
+        ],
+        "result": "Lecture indisponible",
+        "next": 1798923552
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "Shopify",
+          "sujet": "Futurs marchands indépendants",
+          "programme": "Shopify",
+          "reservation": false,
+          "commission": "150.0 USD",
+          "questions": 1
+        }
+      ],
+      "dossier": "Shopify",
+      "angle": "simulation",
+      "frein": "prix",
+      "total": 1
+    },
     {
       "time": 1798285687,
       "run": "51943291607",
@@ -924,7 +957,7 @@
   "checks": {
     "Shopify": {
       "name": "Shopify",
-      "time": 1797705029,
+      "time": 1798318752,
       "url": "https://help.shopify.com/en/affiliates/earnings",
       "markers": [
         "France (FR)",
@@ -932,7 +965,7 @@
         "full price"
       ],
       "result": "Lecture indisponible",
-      "next": 1798309829
+      "next": 1798923552
     },
     "Kinsta": {
       "name": "Kinsta",
@@ -1062,13 +1095,13 @@
   },
   "acquisition": {
     "web-0": {
-      "time": 1797706819,
+      "time": 1798318757,
       "sector": "web",
-      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=wordpress&q=hosting&filter=total&fromdate=1734634819&todate=1797706819",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=wordpress&q=hosting&filter=total&fromdate=1735246757&todate=1798318757",
       "title": "wordpress",
       "term": "hosting",
       "total": 5,
-      "after": 1798311619
+      "after": 1798923557
     },
     "vente-0": {
       "time": 1797706819,
@@ -1171,9 +1204,9 @@
     }
   },
   "veille_marches": {
-    "date": 1798285687,
-    "total_brut": 23,
-    "echantillon": 23,
+    "date": 1798318757,
+    "total_brut": 24,
+    "echantillon": 24,
     "pistes": {
       "26-112002": {
         "marche": "Web",
@@ -1234,10 +1267,14 @@
       "26-124083": {
         "marche": "Traduction",
         "fin": "2027-01-29T12:00:00+00:00"
+      },
+      "26-125041": {
+        "marche": "CRM",
+        "fin": "2027-02-15T12:00:00+00:00"
       }
     },
     "demande": {
-      "CRM": 2,
+      "CRM": 3,
       "Web": 8,
       "Courriel": 0,
       "Commerce": 1,
@@ -1247,12 +1284,12 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Sécurité",
+    "priorite_recherche": "CRM",
     "recherche": {
       "Web": 1798235984,
       "Sécurité": 1798285687,
       "Traduction": 1798201522,
-      "CRM": 1798149849
+      "CRM": 1798318757
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
