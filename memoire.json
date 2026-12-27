@@ -26,9 +26,9 @@
       "after": 1798325579
     },
     "travel:Paris": {
-      "attempts": 1,
+      "attempts": 2,
       "total": 1,
-      "after": 1798369018
+      "after": 1798977325
     },
     "travel:Pompeii": {
       "attempts": 1,
@@ -82,6 +82,47 @@
     }
   },
   "events": [
+    {
+      "time": 1798372525,
+      "run": "52104659507",
+      "topic": "travel:Paris",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Paris&filter=total&fromdate=1766836525&todate=1798372525",
+      "control": {
+        "name": "Kinsta",
+        "time": 1798372525,
+        "url": "https://kinsta.com/affiliates/",
+        "markers": [
+          "$500",
+          "10%",
+          "60-day"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1798977325
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "75760P2",
+          "sujet": "Londres à pied",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.67 EUR",
+          "questions": 2
+        },
+        {
+          "id": "46018P3",
+          "sujet": "Paris en une journée",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "7.92 EUR",
+          "questions": 1
+        }
+      ],
+      "dossier": "46018P3",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 1
+    },
     {
       "time": 1798318752,
       "run": "52007773984",
@@ -939,7 +980,16 @@
       "total": 2
     }
   ],
-  "next": [],
+  "next": [
+    {
+      "id": "75760P2",
+      "sujet": "Londres à pied",
+      "programme": "Viator",
+      "reservation": true,
+      "commission": "4.67 EUR",
+      "questions": 2
+    }
+  ],
   "snapshot": {
     "67584P2": 680,
     "46018P3": 792,
@@ -969,7 +1019,7 @@
     },
     "Kinsta": {
       "name": "Kinsta",
-      "time": 1797706813,
+      "time": 1798372525,
       "url": "https://kinsta.com/affiliates/",
       "markers": [
         "$500",
@@ -977,7 +1027,7 @@
         "60-day"
       ],
       "result": "Mentions retrouvées",
-      "next": 1798311613
+      "next": 1798977325
     },
     "Semrush": {
       "name": "Semrush",
@@ -1122,22 +1172,22 @@
       "after": 1800139984
     },
     "seo-0": {
-      "time": 1797720784,
+      "time": 1798372530,
       "sector": "seo",
-      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=seo&q=tools&filter=total&fromdate=1734648784&todate=1797720784",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=seo&q=tools&filter=total&fromdate=1735300530&todate=1798372530",
       "title": "seo",
       "term": "tools",
       "total": 4,
-      "after": 1798325584
+      "after": 1798977330
     },
     "web-1": {
-      "time": 1797764223,
+      "time": 1798372530,
       "sector": "web",
-      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=migration&q=hosting&filter=total&fromdate=1734692223&todate=1797764223",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=webmasters&title=migration&q=hosting&filter=total&fromdate=1735300530&todate=1798372530",
       "title": "migration",
       "term": "hosting",
       "total": 1,
-      "after": 1798369023
+      "after": 1798977330
     },
     "vente-1": {
       "time": 1797764223,
@@ -1204,7 +1254,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798318757,
+    "date": 1798372530,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1284,9 +1334,9 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Web",
     "recherche": {
-      "Web": 1798235984,
+      "Web": 1798372530,
       "Sécurité": 1798285687,
       "Traduction": 1798201522,
       "CRM": 1798318757
