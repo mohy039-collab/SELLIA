@@ -83,6 +83,22 @@
   },
   "events": [
     {
+      "time": 1798468556,
+      "run": "52316658672",
+      "control": {
+        "name": "DataCamp",
+        "time": 1798468556,
+        "url": "https://www.datacamp.com/affiliates/terms-and-conditions",
+        "markers": [
+          "7.5-25%",
+          "15-80%"
+        ],
+        "result": "Lecture indisponible",
+        "next": 1799073356
+      },
+      "idle": true
+    },
+    {
       "time": 1798406967,
       "run": "52174253315",
       "topic": "travel:London",
@@ -1067,14 +1083,14 @@
     },
     "DataCamp": {
       "name": "DataCamp",
-      "time": 1797764218,
+      "time": 1798468556,
       "url": "https://www.datacamp.com/affiliates/terms-and-conditions",
       "markers": [
         "7.5-25%",
         "15-80%"
       ],
       "result": "Lecture indisponible",
-      "next": 1798369018
+      "next": 1799073356
     },
     "Hostinger": {
       "name": "Hostinger",
@@ -1278,7 +1294,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798406971,
+    "date": 1798468557,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1358,9 +1374,9 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Web",
     "recherche": {
-      "Web": 1798372530,
+      "Web": 1798468557,
       "Sécurité": 1798285687,
       "Traduction": 1798201522,
       "CRM": 1798406971
