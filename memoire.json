@@ -83,6 +83,23 @@
   },
   "events": [
     {
+      "time": 1798506666,
+      "run": "52422963984",
+      "control": {
+        "name": "Hostinger",
+        "time": 1798506666,
+        "url": "https://www.hostinger.com/legal/affiliate-program-agreement",
+        "markers": [
+          "$300",
+          "3 approved conversions",
+          "$100"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1799111466
+      },
+      "idle": true
+    },
+    {
       "time": 1798468556,
       "run": "52316658672",
       "control": {
@@ -1094,7 +1111,7 @@
     },
     "Hostinger": {
       "name": "Hostinger",
-      "time": 1797799021,
+      "time": 1798506666,
       "url": "https://www.hostinger.com/legal/affiliate-program-agreement",
       "markers": [
         "$300",
@@ -1102,7 +1119,7 @@
         "$100"
       ],
       "result": "Mentions retrouvées",
-      "next": 1798403821
+      "next": 1799111466
     },
     "Bluehost": {
       "name": "Bluehost",
@@ -1294,7 +1311,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798468557,
+    "date": 1798506666,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1374,12 +1391,12 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "CRM",
     "recherche": {
       "Web": 1798468557,
       "Sécurité": 1798285687,
       "Traduction": 1798201522,
-      "CRM": 1798406971
+      "CRM": 1798506666
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
