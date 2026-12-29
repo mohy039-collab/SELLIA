@@ -83,6 +83,22 @@
   },
   "events": [
     {
+      "time": 1798551880,
+      "run": "52533556671",
+      "control": {
+        "name": "Bluehost",
+        "time": 1798551880,
+        "url": "https://www.bluehost.com/affiliates",
+        "markers": [
+          "$65",
+          "30 day"
+        ],
+        "result": "Lecture indisponible",
+        "next": 1799156680
+      },
+      "idle": true
+    },
+    {
       "time": 1798506666,
       "run": "52422963984",
       "control": {
@@ -1123,14 +1139,14 @@
     },
     "Bluehost": {
       "name": "Bluehost",
-      "time": 1797859042,
+      "time": 1798551880,
       "url": "https://www.bluehost.com/affiliates",
       "markers": [
         "$65",
         "30 day"
       ],
       "result": "Lecture indisponible",
-      "next": 1798463842
+      "next": 1799156680
     },
     "Skillshare": {
       "name": "Skillshare",
@@ -1311,7 +1327,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798506666,
+    "date": 1798551881,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1391,11 +1407,11 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Traduction",
     "recherche": {
       "Web": 1798468557,
       "Sécurité": 1798285687,
-      "Traduction": 1798201522,
+      "Traduction": 1798551881,
       "CRM": 1798506666
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
