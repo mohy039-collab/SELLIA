@@ -83,6 +83,22 @@
   },
   "events": [
     {
+      "time": 1798671020,
+      "run": "52856382345",
+      "control": {
+        "name": "Printful",
+        "time": 1798671020,
+        "url": "https://www.printful.com/affiliates",
+        "markers": [
+          "10%",
+          "12 months"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1799275820
+      },
+      "idle": true
+    },
+    {
       "time": 1798635491,
       "run": "52754760512",
       "control": {
@@ -1204,14 +1220,14 @@
     },
     "Printful": {
       "name": "Printful",
-      "time": 1797977570,
+      "time": 1798671020,
       "url": "https://www.printful.com/affiliates",
       "markers": [
         "10%",
         "12 months"
       ],
       "result": "Mentions retrouvées",
-      "next": 1798582370
+      "next": 1799275820
     },
     "Razer": {
       "name": "Razer",
@@ -1359,7 +1375,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798635491,
+    "date": 1798671021,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1439,9 +1455,9 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Web",
     "recherche": {
-      "Web": 1798584300,
+      "Web": 1798671021,
       "Sécurité": 1798285687,
       "Traduction": 1798551881,
       "CRM": 1798635491
