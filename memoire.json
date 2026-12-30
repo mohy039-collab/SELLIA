@@ -83,6 +83,22 @@
   },
   "events": [
     {
+      "time": 1798635491,
+      "run": "52754760512",
+      "control": {
+        "name": "GetResponse",
+        "time": 1798635491,
+        "url": "https://www.getresponse.com/affiliate-programs",
+        "markers": [
+          "40%",
+          "12 months"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1799240291
+      },
+      "idle": true
+    },
+    {
       "time": 1798584299,
       "run": "52630145880",
       "control": {
@@ -1177,14 +1193,14 @@
     },
     "GetResponse": {
       "name": "GetResponse",
-      "time": 1797943863,
+      "time": 1798635491,
       "url": "https://www.getresponse.com/affiliate-programs",
       "markers": [
         "40%",
         "12 months"
       ],
       "result": "Mentions retrouvées",
-      "next": 1798548663
+      "next": 1799240291
     },
     "Printful": {
       "name": "Printful",
@@ -1343,7 +1359,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798584300,
+    "date": 1798635491,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1423,12 +1439,12 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "CRM",
     "recherche": {
       "Web": 1798584300,
       "Sécurité": 1798285687,
       "Traduction": 1798551881,
-      "CRM": 1798506666
+      "CRM": 1798635491
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
