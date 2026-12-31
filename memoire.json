@@ -66,9 +66,9 @@
       "after": 1800482405
     },
     "travel:Heathrow": {
-      "attempts": 1,
+      "attempts": 2,
       "total": 2,
-      "after": 1798720730
+      "after": 1799327859
     },
     "webmasters:Kinsta": {
       "attempts": 1,
@@ -82,6 +82,38 @@
     }
   },
   "events": [
+    {
+      "time": 1798723059,
+      "run": "52971572325",
+      "topic": "travel:Heathrow",
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=travel&title=Heathrow&filter=total&fromdate=1767187059&todate=1798723059",
+      "control": {
+        "name": "Razer",
+        "time": 1798723059,
+        "url": "https://www.razer.com/affiliate",
+        "markers": [
+          "15%",
+          "14-day"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1799327859
+      },
+      "ai": true,
+      "options": [
+        {
+          "id": "5602975P3",
+          "sujet": "Heathrow vers le centre",
+          "programme": "Viator",
+          "reservation": true,
+          "commission": "4.81 EUR",
+          "questions": 2
+        }
+      ],
+      "dossier": "5602975P3",
+      "angle": "simulation",
+      "frein": "disponibilité",
+      "total": 2
+    },
     {
       "time": 1798671020,
       "run": "52856382345",
@@ -1231,14 +1263,14 @@
     },
     "Razer": {
       "name": "Razer",
-      "time": 1798029021,
+      "time": 1798723059,
       "url": "https://www.razer.com/affiliate",
       "markers": [
         "15%",
         "14-day"
       ],
       "result": "Mentions retrouvées",
-      "next": 1798633821
+      "next": 1799327859
     },
     "Surfshark": {
       "name": "Surfshark",
@@ -1375,7 +1407,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798671021,
+    "date": 1798723064,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1455,12 +1487,12 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "Web",
+    "priorite_recherche": "CRM",
     "recherche": {
       "Web": 1798671021,
       "Sécurité": 1798285687,
       "Traduction": 1798551881,
-      "CRM": 1798635491
+      "CRM": 1798723064
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
     "commercial": {
