@@ -83,6 +83,23 @@
   },
   "events": [
     {
+      "time": 1798757033,
+      "run": "53050344246",
+      "control": {
+        "name": "Surfshark",
+        "time": 1798757033,
+        "url": "https://surfshark.com/affiliate",
+        "markers": [
+          "40%",
+          "30 days",
+          "$100"
+        ],
+        "result": "Mentions retrouvées",
+        "next": 1799361833
+      },
+      "idle": true
+    },
+    {
       "time": 1798723059,
       "run": "52971572325",
       "topic": "travel:Heathrow",
@@ -1274,7 +1291,7 @@
     },
     "Surfshark": {
       "name": "Surfshark",
-      "time": 1798063205,
+      "time": 1798757033,
       "url": "https://surfshark.com/affiliate",
       "markers": [
         "40%",
@@ -1282,7 +1299,7 @@
         "$100"
       ],
       "result": "Mentions retrouvées",
-      "next": 1798668005
+      "next": 1799361833
     },
     "Adobe": {
       "name": "Adobe",
@@ -1407,7 +1424,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798723064,
+    "date": 1798757034,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1487,10 +1504,10 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Sécurité",
     "recherche": {
       "Web": 1798671021,
-      "Sécurité": 1798285687,
+      "Sécurité": 1798757034,
       "Traduction": 1798551881,
       "CRM": 1798723064
     },
