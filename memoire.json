@@ -83,6 +83,12 @@
   },
   "events": [
     {
+      "time": 1798892805,
+      "run": "53297174843",
+      "control": null,
+      "idle": true
+    },
+    {
       "time": 1798843736,
       "run": "53211791857",
       "control": null,
@@ -1446,7 +1452,7 @@
     }
   },
   "veille_marches": {
-    "date": 1798843736,
+    "date": 1798892806,
     "total_brut": 24,
     "echantillon": 24,
     "pistes": {
@@ -1526,11 +1532,11 @@
       "Formation": 0,
       "Traduction": 2
     },
-    "priorite_recherche": "CRM",
+    "priorite_recherche": "Traduction",
     "recherche": {
       "Web": 1798811318,
       "Sécurité": 1798757034,
-      "Traduction": 1798551881,
+      "Traduction": 1798892806,
       "CRM": 1798843736
     },
     "statut": "Étude uniquement. Dossiers, usage et contrats non validés.",
